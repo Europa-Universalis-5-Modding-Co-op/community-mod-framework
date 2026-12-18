@@ -1,4 +1,4 @@
-# vanilla: in_game/gui/multiplayer_lobby.gui
+﻿# vanilla: in_game/gui/multiplayer_lobby.gui
 # mod: in_game/gui/multiplayer_lobby.gui
 
 JominiMultiplayerLobby = {
@@ -241,7 +241,7 @@ JominiMultiplayerLobby = {
 						}
 
 						icon = {
-							texture = "gfx/interface/icons/flat_icons/common_language_old.dds"
+							using = common_language_old_texture
 							modify_texture = {
 								using = color_new_gold_texture
 								alpha = 0.8
@@ -251,10 +251,9 @@ JominiMultiplayerLobby = {
 								using = color_new_gold_texture
 								alpha = 0.6
 							}
-							texture_density = 2
 							size = { 20 20 }
 							parentanchor = center
-			
+
 							using = button_panel_tab_icon_effect
 							blockoverride "icon_effect_visible" { visible = no }
 						}
@@ -273,7 +272,7 @@ JominiMultiplayerLobby = {
 							texture_density = 2
 							size = { 30 30 }
 							parentanchor = center
-			
+
 							using = button_panel_tab_icon_effect
 							blockoverride "icon_effect_visible" { visible = no }
 						}
@@ -358,7 +357,7 @@ JominiMultiplayerLobby = {
 							texture_density = 2
 							size = { 20 20 }
 							parentanchor = center
-			
+
 							using = button_panel_tab_icon_effect
 							blockoverride "icon_effect_visible" { visible = no }
 						}
@@ -423,9 +422,7 @@ JominiMultiplayerLobby = {
 					spacing = 5
 					datamodel = "[GetGameContentDLCs]"
 					item = {
-						dlc_banner = {
-							visible = "[And(Not(GameDLC.IsActivated), Not(GameDLC.IsOwned))]"
-						}
+						dlc_banner = { visible = "[And(Not(GameDLC.IsActivated), Not(GameDLC.IsOwned))]" }
 					}
 				}
 
@@ -733,7 +730,7 @@ JominiMultiplayerLobby = {
 						icon = {
 							parentanchor = center
 							size = { 24 24 }
-							texture = "gfx/interface/icons/unit_view/army_visible_icon.dds"
+							using = army_visible_icon_texture
 						}
 					}
 					widget = {
@@ -965,7 +962,7 @@ JominiMultiplayerLobby = {
 	}
 
 	# block "servermode_text" {
-		text = "JOMINI_MULTIPLAYER_GUI_SESSION_SERVER_MODE"
+	text = "JOMINI_MULTIPLAYER_GUI_SESSION_SERVER_MODE"
 	# }
 
 	blockoverride "mp_info_margin" {

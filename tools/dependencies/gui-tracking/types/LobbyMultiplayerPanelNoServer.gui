@@ -105,7 +105,7 @@
 										icon = {
 											size = { 27 27 }
 											parentanchor = center
-											texture = "gfx/interface/icons/map_subdivisons/locked.dds"
+											using = locked_texture
 											glow = {
 												name = "drop_shadow"
 												glow_radius = 3
@@ -167,7 +167,7 @@
 										icon = {
 											size = { 27 27 }
 											parentanchor = center
-											texture = "gfx/interface/icons/map_subdivisons/unlocked.dds"
+											using = unlocked_texture
 											glow = {
 												name = "drop_shadow"
 												glow_radius = 3
@@ -224,7 +224,7 @@
 								blockoverride "title_icon" {
 									icon = {
 										using = tooltip_title_icon_size
-										texture = "gfx/interface/icons/players.dds"
+										using = players_texture
 									}
 								}
 							}
@@ -243,7 +243,7 @@
 									blockoverride "title_icon" {
 										icon = {
 											using = tooltip_title_icon_size
-											texture = "gfx/interface/icons/players.dds"
+											using = players_texture
 										}
 									}
 									# CMF: avoids a tooltip error
