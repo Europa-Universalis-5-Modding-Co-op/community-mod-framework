@@ -4,7 +4,7 @@
     "version": "2.5.0",
     "game_id": "eu5",
     "supported_game_version": "1.4.*",
-    "cmf_last_updated_game_version": "1.4.0",
+    "cmf_last_updated_game_version": "1.4.10",
     "short_description": "A shared mod framework to improve compatibility between different mods.",
     "tags": [
         "Utilities",
