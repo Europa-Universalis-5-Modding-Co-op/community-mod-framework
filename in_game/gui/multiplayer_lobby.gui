@@ -422,7 +422,8 @@ types MultiplayerLobby
 											using = players_texture
 										}
 									}
-									textcontext = "JOMINI_MULTIPLAYER_GUI_AUTO_ACCEPT_TT"
+									# CMF: avoids a tooltip error
+									lowpriotextcontext = "JOMINI_MULTIPLAYER_GUI_AUTO_ACCEPT_TT"
 								}
 							}
 						}
@@ -744,7 +745,8 @@ types MultiplayerLobby
 											using = players_texture
 										}
 									}
-									textcontext = "JOMINI_MULTIPLAYER_GUI_AUTO_ACCEPT_TT"
+									# CMF: avoids a tooltip error
+									lowpriotextcontext = "JOMINI_MULTIPLAYER_GUI_AUTO_ACCEPT_TT"
 								}
 							}
 						}
@@ -1067,7 +1069,8 @@ types MultiplayerLobby
 																		blockoverride "concept_link" {
 																			text = "[country|E]"
 																		}
-																		textcontext = "[Country.GetDifficultyLevelDesc]"
+																		# CMF: avoids a tooltip error
+																		lowpriotextcontext = "[Country.GetDifficultyLevelDesc]"
 																	}
 																}
 
