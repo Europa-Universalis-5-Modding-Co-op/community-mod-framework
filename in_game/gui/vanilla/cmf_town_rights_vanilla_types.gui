@@ -164,6 +164,7 @@ template industry_slot_item {
 	widget = {
 		layoutpolicy_horizontal = expanding
 		layoutpolicy_vertical = expanding
+		minimumsize = { 165 -1 }
 
 		card_list_button = {
 			visible = "[Not(IndustryPromotionSlot.IsEmpty)]"
@@ -193,7 +194,7 @@ template industry_slot_item {
 			}
 
 			vbox = {
-				layoutpolicy_horizontal = expanding
+				size = { 100% 100% }
 				margin = { 5 5 }
 				spacing = 0
 
@@ -216,6 +217,8 @@ template industry_slot_item {
 					using = Font_Size_Medium
 					margin_top = -4
 					align = center|nobaseline
+					elide = right
+					fontsize_min = 12
 					default_format = "#T"
 					text = "[IndustryPromotionSlot.GetType.GetNameWithNoTooltip]"
 				}
@@ -225,7 +228,7 @@ template industry_slot_item {
 					blockoverride "number_container_extra" {
 						margin = { 1 1 }
 					}
-					layoutpolicy_horizontal = expanding
+					layoutpolicy_horizontal = preferred
 					spacing = 8
 
 					text_single = {
@@ -234,23 +237,33 @@ template industry_slot_item {
 						autoresize = no
 						using = Font_Size_Small
 						align = center|nobaseline
+						elide = right
+						fontsize_min = 11
 						margin_top = 15
 						raw_text = "@area! [IndustryPromotionSlot.GetAreaName]"
 					}
 
 					hbox = {
-						layoutpolicy_horizontal = expanding
+						layoutpolicy_horizontal = preferred
 						margin = { 2 0 }
 						spacing = 4
 
 						text_single = {
+							layoutpolicy_horizontal = preferred
+							minimumsize = { 30 -1 }
 							autoresize = yes
 							align = nobaseline
+							elide = right
+							fontsize_min = 11
 							raw_text = "[GetAreaIndustryTaxBase(IndustryPromotionSlot.GetArea, IndustryPromotionSlot.GetType)|+=2]@tax_base!"
 						}
 						text_single = {
+							layoutpolicy_horizontal = preferred
+							minimumsize = { 30 -1 }
 							autoresize = yes
 							align = nobaseline
+							elide = right
+							fontsize_min = 11
 							raw_text = "[GetAreaIndustryIncome(IndustryPromotionSlot.GetArea, IndustryPromotionSlot.GetType)|+=2]@income!"
 						}
 
@@ -292,7 +305,7 @@ template industry_slot_item {
 					}
 				}
 
-
+				expand = {}
 			}
 		}
 

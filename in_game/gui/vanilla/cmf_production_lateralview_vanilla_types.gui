@@ -133,6 +133,11 @@ template production_view_subtabs {
 						blockoverride "button_push_properties" {
 							using = button_tab_toggle_properties_template
 						}
+						blockoverride "button_text_properties" {
+							default_format = "#color_white"
+							margin_left = 36
+							margin_right = 6
+						}
 						action_tooltip = {
 							title = "DISPLAY_FOREIGN"
 							on_action = "[ProductionView.Vars.Set( 'display', 'foreign' )]"
@@ -163,6 +168,11 @@ template production_view_subtabs {
 						layoutpolicy_horizontal = expanding
 						blockoverride "button_push_properties" {
 							using = button_tab_toggle_properties_template
+						}
+						blockoverride "button_text_properties" {
+							default_format = "#color_white"
+							margin_left = 36
+							margin_right = 6
 						}
 						action_tooltip = {
 							title = "DISPLAY_ESTATE"
