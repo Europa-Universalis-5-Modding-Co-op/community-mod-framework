@@ -29,7 +29,7 @@
 						icon = {
 							visible = "[Not(LobbyView.ShouldShowEnabledDLCs)]"
 							size = { 22 22 }
-							texture = "gfx/interface/buttons/flats/button_simple_right.dds"
+							using = button_simple_right_texture
 							using = color_gold
 							modify_texture = {
 								using = overlay_window_texture
@@ -41,7 +41,7 @@
 						icon = {
 							visible = "[LobbyView.ShouldShowEnabledDLCs]"
 							size = { 22 22 }
-							texture = "gfx/interface/buttons/flats/button_simple_down.dds"
+							using = button_simple_down_texture
 							using = color_gold
 							modify_texture = {
 								using = overlay_window_texture
@@ -67,7 +67,7 @@
 							datamodel_wrap = 1
 							flipdirection = yes
 							setitemsizefromcell = yes
-		
+
 							item = {
 								widget = {
 									size = { 99% 48 }
@@ -113,7 +113,7 @@
 						icon = {
 							visible = "[Not(LobbyView.ShouldShowEnabledMods)]"
 							size = { 22 22 }
-							texture = "gfx/interface/buttons/flats/button_simple_right.dds"
+							using = button_simple_right_texture
 							using = color_gold
 							modify_texture = {
 								using = overlay_window_texture
@@ -125,7 +125,7 @@
 						icon = {
 							visible = "[LobbyView.ShouldShowEnabledMods]"
 							size = { 22 22 }
-							texture = "gfx/interface/buttons/flats/button_simple_down.dds"
+							using = button_simple_down_texture
 							using = color_gold
 							modify_texture = {
 								using = overlay_window_texture

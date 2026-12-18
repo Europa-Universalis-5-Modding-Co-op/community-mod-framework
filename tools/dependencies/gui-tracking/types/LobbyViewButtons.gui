@@ -24,7 +24,7 @@
 					blockoverride "title_icon" {
 						icon = {
 							using = tooltip_title_icon_size
-							texture = "gfx/interface/icons/flat_icons/tabicons/settings_flat_icon.dds"
+							using = settings_flat_icon_texture
 						}
 					}
 
@@ -130,7 +130,7 @@
 					blockoverride "title_icon" {
 						icon = {
 							using = tooltip_title_icon_size
-							texture = "gfx/interface/icons/flat_icons/tabicons/settings_flat_icon.dds"
+							using = settings_flat_icon_texture
 						}
 					}
 
@@ -167,7 +167,7 @@
 					blockoverride "title_icon" {
 						icon = {
 							using = tooltip_title_icon_size
-							texture = "gfx/interface/icons/unit_view/army_visible_icon.dds"
+							using = army_visible_icon_texture
 						}
 					}
 
@@ -197,7 +197,7 @@
 				texture = "gfx/interface/icons/alerts_icons/form_new_country.dds"
 				texture_density = 2
 			}
-			
+
 			action_tooltip = {
 				title = "LOBBY_OPEN_SELECTED_COUNTRY_TT"
 				on_action = "[GameLobby.Vars.SetOrToggle('subtab','not_selected_country')]"
@@ -211,7 +211,7 @@
 					blockoverride "title_icon" {
 						icon = {
 							using = tooltip_title_icon_size
-							texture = "gfx/interface/buttons/flats/release_country.dds"
+							using = release_country_texture
 
 							modify_texture = {
 								using = color_new_gold_texture
@@ -285,7 +285,7 @@
 					blockoverride "title_icon" {
 						icon = {
 							using = tooltip_title_icon_size
-							texture = "gfx/interface/buttons/flats/release_country.dds"
+							using = release_country_texture
 
 							modify_texture = {
 								using = color_new_gold_texture

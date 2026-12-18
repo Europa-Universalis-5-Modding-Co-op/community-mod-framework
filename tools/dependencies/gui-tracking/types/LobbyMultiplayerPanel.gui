@@ -261,7 +261,7 @@
 										icon = {
 											size = { 27 27 }
 											parentanchor = center
-											texture = "gfx/interface/icons/map_subdivisons/locked.dds"
+											using = locked_texture
 											glow = {
 												name = "drop_shadow"
 												glow_radius = 3
@@ -324,7 +324,7 @@
 										icon = {
 											size = { 27 27 }
 											parentanchor = center
-											texture = "gfx/interface/icons/map_subdivisons/unlocked.dds"
+											using = unlocked_texture
 											glow = {
 												name = "drop_shadow"
 												glow_radius = 3
@@ -404,7 +404,7 @@
 										blockoverride "title_icon" {
 											icon = {
 												using = tooltip_title_icon_size
-												texture = "gfx/interface/icons/players.dds"
+												using = players_texture
 											}
 										}
 									}
@@ -416,7 +416,7 @@
 									blockoverride "title_icon" {
 										icon = {
 											using = tooltip_title_icon_size
-											texture = "gfx/interface/icons/players.dds"
+											using = players_texture
 										}
 									}
 									textcontext = "JOMINI_MULTIPLAYER_GUI_AUTO_ACCEPT_TT"
@@ -482,9 +482,9 @@
 		widget = {
 			parentanchor = right
 			size = { 40 40 }
-	
+
 			ui_direction_button_holder_right = {}
-	
+
 			button_close_alt = {
 				blockoverride "close_on_action" {
 					on_action = "[GameLobby.Vars.SetOrToggle('tab','multiplayer')]"

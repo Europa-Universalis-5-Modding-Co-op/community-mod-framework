@@ -1,178 +1,461 @@
 # vanilla: in_game/gui/multiplayer_lobby.gui
 # mod: in_game/gui/multiplayer_lobby.gui
 
-basic_dialog_phoenix = {
+window = {
 	name = "game_lobby_dlc_window"
 	datacontext = "[GameLobbyDLCView.GetDLC]"
-	position = { 0 -40 }
+	parentanchor = center
 
-	blockoverride "dialog_content_bckg" { }
-	blockoverride "header_obj" {}
-	blockoverride "window_outside_margin" { margin = { 5 10 } }
-	blockoverride "bottom_space" {}
-	blockoverride "content_inside" {}
-	blockoverride "content_outside"  {
+	vbox = {
+		set_parent_size_to_minimum = yes
+		minimumsize = { 600 200 }
+		maximumsize = { 600 300 }
+
 		vbox = {
-			margin = { 10 15 }
-			margin_top = 20
-			spacing = 10
-
-			widget = {
-				size = { 596 243 }
-				
-				background = {
-					texture = "[GameDLC.GetTooltipBackground]"
-					texture_density = 2
-					fittype = centercrop
-				}
-
-				widget = {
-					size = {100% 100%}
-					using = bg_age_event_frame
-					ignore_layout = yes
-				}
-			}
+			using = layoutpolicy_expanding
+			bottomtotop = yes
 
 			vbox = {
 				layoutpolicy_horizontal = expanding
+				margin = { 5 10 }
+				spacing = 10
+				using = layoutpolicy_expanding
+				using = bg_age_event_inner
+				using = bg_age_event_frame
+				blockoverride "bg_age_event_shadow_margin" { margin = { 4 5 } }
+				blockoverride "bg_age_event_frame_margin" { margin = { 0 2 } }
 
-				hbox = {
-					layoutpolicy_horizontal = expanding
-					using = bg_text_mask_container_dark_blue
-					margin = { 10 7 }
+				expand = {}
 
-					text_multi = {
-						layoutpolicy_horizontal = expanding
-						text = "[GameDLC.GetTooltipDesc]"
-						align = left|nobaseline
-						default_format = "#color_light_gray"
-						fontsize = 14
-						autoresize = yes
-					}
-				}
+				vbox = {
+					margin = { 10 15 }
+					margin_top = 20
+					spacing = 10
 
-				hbox = {
-					using = layoutpolicy_expanding
-					margin = { 10 0 }
+					widget = {
+						size = { 818 243 }
 
-					hbox = {
-						datamodel = "[GameLobbyDLCView.GetRelatedCountries]"
-						item = {
-							icon = {
-								texture = "gfx/interface/component_decoration/fate_of_the_phoenix/banner_arrow.dds"
+						widget = {
+							size = { 105% 100% }
+							parentanchor = hcenter
+							background = {
+								texture = "[GameDLC.GetTooltipBackground]"
 								texture_density = 2
-								
-								country_flag_small = {
-									parentanchor = hcenter
-									position = { 0 5 }
+								fittype = centercrop
+							}
+
+							widget = {
+								size = { 100% 100% }
+								using = bg_age_event_frame
+							}
+						}
+
+						button_regular = {
+							visible = no
+							parentanchor = bottom|right
+							position = { -5 -5 }
+
+							# visible = "[IsLobbyOpen]"
+							action_tooltip = {
+								title = "GAME_DLC_VISIT_STORE"
+								on_action = "[GameDLC.OpenURL]"
+							}
+
+							hbox = {
+								resizeparent = yes
+								margin = { 10 5 }
+								minimumsize = { 80 30 }
+								spacing = 10
+
+								icon = {
+									using = button_small_round_texture
+									frame = 1
+									size = { 30 30 }
+
+									icon = {
+										size = {20 20}
+										parentanchor = center
+										using = steam_logo_texture
+									}
+								}
+
+								text_single = {
+									margin_right = 5
+									autoresize = yes
+									text = "GAME_DLC_VISIT_STORE"
+								}
+							}
+
+							tooltipwidget = { BasicFunctionalTooltip = {}}
+						}
+					}
+
+					vbox = {
+						layoutpolicy_horizontal = expanding
+
+						hbox = {
+							layoutpolicy_horizontal = expanding
+							margin = { 15 10 }
+							spacing = 5
+
+							background = {
+								using = bg_lobby_banner_purple_texture
+							}
+
+							background = {
+								using = bg_header_pattern_texture
+								texture_density = 1.3
+								spriteType = corneredtiled
+								spriteborder = { 0 0 }
+								alpha = 0.15
+								margin_bottom = -5
+								margin_top = -5
+
+								modify_texture = {
+									using = color_dark_purple_texture
+									blend_mode = overlay
+								}
+							}
+
+							hbox = {
+								datamodel = "[GameLobbyDLCView.GetRelatedTags]"
+								item = {
+									container = {
+										container = {
+											visible = "[DLCRelatedTagItem.HasRelatedCountry]"
+
+											country_flag_mid = {
+												parentanchor = hcenter
+												datacontext = "[DLCRelatedTagItem.GetRelatedCountry]"
+
+												blockoverride "click_action" {
+													visible = "[IsLobbyOpen]"
+													title = "LOBBYVIEW_SELECT_COUNTRY"
+													on_action = "[SetLobbyCountry(Country.Self)]"
+												}
+											}
+										}
+
+										container = {
+											visible = "[And(Not(DLCRelatedTagItem.HasRelatedCountry), DLCRelatedTagItem.HasRelatedFormableCountry)]"
+
+											country_flag = {
+												size = { 72 48 }
+												parentanchor = hcenter
+												datacontext = "[DLCRelatedTagItem.GetRelatedFormableCountry]"
+
+												blockoverride "tooltip" {
+													tagtooltip_enabled = yes
+													tooltip = "[FormableCountry.GetName]"
+												}
+
+												blockoverride "contextmenu" {
+													contextmenu_enabled = no
+												}
+
+												blockoverride "flag" {
+													datacontext = "[FormableCountry.GetOrCreateCoatOfArms(Player.Self)]"
+													texture = "[CoatOfArmsWrapper.GetTexture('(int32)144','(int32)96')]"
+													frame = "[CoatOfArmsWrapper.GetFrame('(int32)144','(int32)96')]"
+													framesize = "[CoatOfArmsWrapper.GetFrameSizeOrFallback('(int32)144','(int32)96','(float)0.5')]"
+													texture_density = 2
+												}
+
+												blockoverride "flag_frame_texture" {
+													texture = "gfx/interface/component_decoration/flag_frames/frame_2.dds"
+												}
+
+												blockoverride "click" {}
+												blockoverride "double_click" {}
+												blockoverride "rightclick" {}
+												blockoverride "hover" {}
+											}
+										}
+
+										container = {
+											visible = "[And(Not(DLCRelatedTagItem.HasRelatedCountry), Not(DLCRelatedTagItem.HasRelatedFormableCountry))]"
+
+											country_flag_mid = {
+												parentanchor = hcenter
+												datacontext = "[DLCRelatedTagItem.GetRelatedCountry]"
+
+												blockoverride "tooltip" {
+													tagtooltip_enabled = yes
+													tooltip = "[Country.GetName]"
+												}
+											}
+										}
+									}
+								}
+							}
+
+							hbox = {
+								visible = "[DataModelHasItems(GameLobbyDLCView.GetSecondaryRelatedTags)]"
+								layoutpolicy_horizontal = preferred
+								margin_left = 12
+
+								flowcontainer = {
+									wrap_basedon = parent
+									layoutpolicy_horizontal = preferred
+									spacing = 0
+
+									datamodel = "[GameLobbyDLCView.GetSecondaryRelatedTags]"
+									item = {
+										container = {
+											container = {
+												visible = "[DLCRelatedTagItem.HasRelatedCountry]"
+
+												country_flag_small = {
+													parentanchor = hcenter
+													datacontext = "[DLCRelatedTagItem.GetRelatedCountry]"
+
+													blockoverride "tooltip" {
+														tagtooltip_enabled = yes
+														tooltip = "[Country.GetName]"
+													}
+
+													blockoverride "click_action" {
+														visible = "[IsLobbyOpen]"
+														title = "LOBBYVIEW_SELECT_COUNTRY"
+														on_action = "[SetLobbyCountry(Country.Self)]"
+													}
+												}
+											}
+
+											container = {
+												visible = "[And(Not(DLCRelatedTagItem.HasRelatedCountry), DLCRelatedTagItem.HasRelatedFormableCountry)]"
+
+												country_flag = {
+													size = { 36 24 }
+													parentanchor = hcenter
+													datacontext = "[DLCRelatedTagItem.GetRelatedFormableCountry]"
+
+													blockoverride "tooltip" {
+														tagtooltip_enabled = yes
+														tooltip = "[FormableCountry.GetName]"
+													}
+
+													blockoverride "contextmenu" {
+														contextmenu_enabled = no
+													}
+
+													blockoverride "flag" {
+														datacontext = "[FormableCountry.GetOrCreateCoatOfArms(Player.Self)]"
+														texture = "[CoatOfArmsWrapper.GetTexture('(int32)72','(int32)48')]"
+														frame = "[CoatOfArmsWrapper.GetFrame('(int32)72','(int32)48')]"
+														framesize = "[CoatOfArmsWrapper.GetFrameSizeOrFallback('(int32)72','(int32)48','(float)0.5')]"
+														texture_density = 2
+													}
+
+													blockoverride "click" {}
+													blockoverride "double_click" {}
+													blockoverride "rightclick" {}
+													blockoverride "hover" {}
+												}
+											}
+
+											container = {
+												visible = "[And(Not(DLCRelatedTagItem.HasRelatedCountry), Not(DLCRelatedTagItem.HasRelatedFormableCountry))]"
+
+												country_flag_small = {
+													parentanchor = hcenter
+													datacontext = "[DLCRelatedTagItem.GetRelatedCountry]"
+
+													blockoverride "tooltip" {
+														tagtooltip_enabled = yes
+														tooltip = "[Country.GetName]"
+													}
+												}
+											}
+										}
+									}
 								}
 							}
 						}
-					}
-					
-					expand = {}
-				}
-			}
-			
-			
 
-			fixedgridbox = {
-				datamodel = "[DataModelFirst(GameLobbyDLCView.GetUniqueContentItemShowcase, '(int32)8')]"
-				addcolumn = 72
-				addrow = 90
-				datamodel_wrap = 9
-				maxhorizontalslots = 9
-				setitemsizefromcell = yes
-				flipdirection = yes
-				item = {
-					unique_content_item_specific = {
-						tagtooltip_enabled = yes
-						tooltip = "[UniqueContentItem.GetName]"
+						hbox = {
+							layoutpolicy_horizontal = expanding
+							using = bg_text_mask_container_dark_blue
+							margin = { 10 7 }
 
-						blockoverride "country_culture_datacontext" {
-							datacontext = "[GameLobbyDLCView.GetFirstRelatedCountry]"
-						}
-						blockoverride "subunit_illustration" {
-							using = unit_type_illustration_playable_preview
+							text_multi = {
+								layoutpolicy_horizontal = expanding
+								text = "[GameDLC.GetTooltipDesc]"
+								align = left|nobaseline
+								default_format = "#color_light_gray"
+								fontsize = 14
+								autoresize = yes
+							}
 						}
 					}
-				}
-			}
 
-			container = {
-				using = bg_paper_card
-				using = bg_cabinet_card_frame
 
-				# Background
-				flowcontainer = {
-					direction = vertical
-					datamodel = "[DataModelRepeatedItem(
-					Add_int32(Divide_int32(Add_int32(GetDataModelSize(GameLobbyDLCView.GetUniqueContentTypeCategories),
-					Add_int32(Add_int32(Add_int32('(int32)1', Select_int32(GreaterThan_int32(GameLobbyDLCView.GetUniqueContentDescription.GetPortraitAssetsAmount,'(int32)0'),'(int32)1','(int32)0')),
-					Select_int32(GreaterThan_int32(GameLobbyDLCView.GetUniqueContentDescription.GetLoadingScreensAmount,'(int32)0'),'(int32)1','(int32)0')),
-					Add_int32(Select_int32(GreaterThan_int32(GameLobbyDLCView.GetUniqueContentDescription.GetMusicTracksAmount,'(int32)0'),'(int32)1','(int32)0'),
-					Select_int32(GreaterThan_int32(GameLobbyDLCView.GetUniqueContentDescription.GetUnitIllustrationsAmount,'(int32)0'),'(int32)1','(int32)0')))
-					),'(int32)5'), '(int32)1')
-					)]"
-					
-					item = {
-						flowcontainer = {
-							datamodel = "[DataModelRepeatedItem('(int32)5')]"
-							item = {
+					vbox = {
+						layoutpolicy_horizontal = expanding
+						spacing = 5
+
+						hbox = {
+							layoutpolicy_horizontal = preferred
+							layoutpolicy_vertical = preferred
+							margin = { 5 5 }
+							spacing = 2
+
+							using = bg_paper_card
+							using = bg_cabinet_card_frame
+
+							hbox = {
+
+								datamodel = "[GameLobbyDLCView.GetHighlightedShowcaseItems]"
+								item = {
+									unique_content_item_specific = {
+										size = { 72 90 }
+										tagtooltip_enabled = yes
+										tooltip = "[UniqueContentItem.GetName]"
+
+										blockoverride "country_culture_datacontext" {
+											datacontext = "[GameLobbyDLCView.GetFirstRelatedCountry]"
+										}
+										blockoverride "subunit_illustration" {
+											using = unit_type_illustration_playable_preview
+										}
+									}
+								}
+							}
+
+							hbox = {
+								layoutpolicy_horizontal = expanding
+
+								button_regular = {
+									size = { 20 84 }
+
+									visible = "[GameLobbyDLCView.IsShowcaseScrolling]"
+									onpressed = "[GameLobbyDLCView.ShowcaseScrollLeft]"
+									onreleased = "[GameLobbyDLCView.ShowcaseScrollStop]"
+									onmousehierarchyleave = "[GameLobbyDLCView.ShowcaseScrollStop]"
+
+									button = {
+										alwaystransparent = yes
+										parentanchor = center
+										position = { -2 0 }
+										size = { 20 20 }
+										using = arrow_right_texture
+										mirror = horizontal
+									}
+								}
+
 								widget = {
-									size = { @[unique_content_width + 10] @unique_content_height }
+									name = "dlc_showcase_viewport"
+									layoutpolicy_horizontal = expanding
+									size = { 100 90 }
+									scissor = yes
+
 									widget = {
+										name = "dlc_showcase_strip"
 										size = { 100% 100% }
-										visible = "[IsOdd_int32(Add_int32(PdxGuiWidget.GetIndexInDataModel, PdxGuiWidget.AccessParent.AccessParent.GetIndexInDataModel))]"
-										using = bg_text_mask_container_brown
+										allow_outside = yes
+
+										hbox = {
+											name = "dlc_showcase_items"
+											datamodel = "[GameLobbyDLCView.GetShowcaseCarouselItems]"
+											item = {
+												unique_content_item_specific = {
+													size = { 72 90 }
+													tagtooltip_enabled = yes
+													tooltip = "[UniqueContentItem.GetName]"
+
+													blockoverride "country_culture_datacontext" {
+														datacontext = "[GameLobbyDLCView.GetFirstRelatedCountry]"
+													}
+													blockoverride "subunit_illustration" {
+														using = unit_type_illustration_playable_preview
+													}
+												}
+											}
+										}
+									}
+								}
+
+								button_regular = {
+									size = { 20 84 }
+
+									visible = "[GameLobbyDLCView.IsShowcaseScrolling]"
+									onpressed = "[GameLobbyDLCView.ShowcaseScrollRight]"
+									onreleased = "[GameLobbyDLCView.ShowcaseScrollStop]"
+									onmousehierarchyleave = "[GameLobbyDLCView.ShowcaseScrollStop]"
+
+									button = {
+										parentanchor = center
+										position = { 2 0 }
+										size = { 20 20 }
+										alwaystransparent = yes
+										using = arrow_right_texture
 									}
 								}
 							}
 						}
+			
 					}
-				}
+
+					vbox = {
+						layoutpolicy_horizontal = expanding
 				
-				flowcontainer = {
-					wrap_count = 5
-					ignoreinvisible = yes
-					righttoleft = yes
+						vbox = {
+							layoutpolicy_horizontal = expanding
+							margin = { 4 0 } 
+							datacontext_from_model = { 
+								datamodel = "[GameLobbyDLCView.GetRelatedCountries]"
+								index = 0
+							}
 
-					unique_content_type_category_item = {
-						datacontext = "[GameLobbyDLCView.GetUniqueContentDescription]"
-						visible = "[GreaterThan_int32(UniqueContentDescription.GetUnitIllustrationsAmount, '(int32)0')]"
+							flowcontainer = {
+								layoutpolicy_horizontal = expanding
+								wrap_basedon = parent
+								righttoleft = yes
+						
+								unique_content_type_category_square_item = {
+									datacontext = "[GameLobbyDLCView.GetUniqueContentDescription]"
+									visible = "[GreaterThan_int32(UniqueContentDescription.GetUnitIllustrationsAmount, '(int32)0')]"
 
-						blockoverride "unique_content_type_category_icon" {
-							texture = "gfx/interface/icons/flat_icons/tabicons/military.dds"
-						}
-						blockoverride "unique_content_type_category_text" {
-							text = "[UniqueContentDescription.GetUnitIllustrationsAmount]"
-						}
-						blockoverride "unique_content_type_category_tooltip" {
-							tooltipwidget = {
-								ContextualTooltipType = {
-									blockoverride "title_text" {
+									blockoverride "unique_content_type_category_icon" {
+										texture = "gfx/interface/icons/flat_icons/tabicons/military.dds"
+									}
+									blockoverride "unique_content_type_category_title_text" {
 										text = "UNIT_ILLUSTRATIONS_CONTENT_CATEGORY"
+										default_format = "#e"
 									}
-									blockoverride "title_icon" {
-										icon = {
-											using = tooltip_title_icon_size
-											texture = "gfx/interface/icons/flat_icons/tabicons/military.dds"
-										}
+									blockoverride "unique_content_type_category_text" {
+										text = "[UniqueContentDescription.GetUnitIllustrationsAmount]"
+										default_format = "#L"
 									}
-									blockoverride "concept_link" {
-										visible = no
-									}
-									blockoverride "tooltip_content" {
-										TooltipListBase = {
-											TooltipScrolledContentSection = {
-												blockoverride "section_content" {
-													flowcontainer = {
-														margin = { 10 10 }
-														spacing = 10
-														wrap_count = 3
-														datamodel = "[UniqueContentDescription.GetUnitIllustrationItems]"
-														item = {
-															unit_illustration_item = {}
+									blockoverride "unique_content_type_category_tooltip" {
+										tooltipwidget = {
+											ContextualTooltipType = {
+												blockoverride "title_text" {
+													text = "UNIT_ILLUSTRATIONS_CONTENT_CATEGORY"
+												}
+												blockoverride "title_icon" {
+													icon = {
+														using = tooltip_title_icon_size
+														texture = "gfx/interface/icons/flat_icons/tabicons/military.dds"
+													}
+												}
+												blockoverride "concept_link" {
+													visible = no
+												}
+												blockoverride "tooltip_content" {
+													TooltipListBase = {
+														TooltipScrolledContentSection = {
+															blockoverride "section_content" {
+																flowcontainer = {
+																	margin = { 10 10 }
+																	spacing = 10
+																	wrap_count = 3
+																	datamodel = "[UniqueContentDescription.GetUnitIllustrationItems]"
+																	item = {
+																		unit_illustration_item = {}
+																	}
+																}
+															}
 														}
 													}
 												}
@@ -180,90 +463,47 @@ basic_dialog_phoenix = {
 										}
 									}
 								}
-							}
-						}
-					}
 
-					unique_content_type_category_item = {
-						datacontext = "[GameLobbyDLCView.GetUniqueContentDescription]"
-						visible = "[GreaterThan_int32(UniqueContentDescription.GetMusicTracksAmount, '(int32)0')]"
+								unique_content_type_category_square_item = {
+									datacontext = "[GameLobbyDLCView.GetUniqueContentDescription]"
+									visible = "[GreaterThan_int32(UniqueContentDescription.GetMusicTracksAmount, '(int32)0')]"
 
-						blockoverride "unique_content_type_category_icon" {
-							texture = "gfx/interface/icons/flat_icons/tabicons/music.dds"
-						}
-						blockoverride "unique_content_type_category_text" {
-							text = "[UniqueContentDescription.GetMusicTracksAmount]"
-						}
-						blockoverride "unique_content_type_category_tooltip" {
-							tooltipwidget = {
-								ContextualTooltipType = {
-									blockoverride "title_text" {
+									blockoverride "unique_content_type_category_icon" {
+										texture = "gfx/interface/icons/flat_icons/tabicons/music.dds"
+									}
+									blockoverride "unique_content_type_category_title_text" {
 										text = "MUSIC_CONTENT_CATEGORY"
+										default_format = "#e"
 									}
-									blockoverride "title_icon" {
-										icon = {
-											using = tooltip_title_icon_size
-											texture = "gfx/interface/icons/flat_icons/tabicons/music.dds"
-										}
+									blockoverride "unique_content_type_category_text" {
+										text = "[UniqueContentDescription.GetMusicTracksAmount]"
+										default_format = "#L"
 									}
-									blockoverride "concept_link" {
-										visible = no
-									}
-									blockoverride "tooltip_content" {
-										TooltipListBase = {
-											TooltipScrolledContentSection = {
-												blockoverride "section_content" {
-													margin = { 5 5 }
-													datamodel = "[UniqueContentDescription.GetMusicTrackItems]"
-													item = {
-														music_player_track_item = {}
+									blockoverride "unique_content_type_category_tooltip" {
+										tooltipwidget = {
+											ContextualTooltipType = {
+												blockoverride "title_text" {
+													text = "MUSIC_CONTENT_CATEGORY"
+												}
+												blockoverride "title_icon" {
+													icon = {
+														using = tooltip_title_icon_size
+														texture = "gfx/interface/icons/flat_icons/tabicons/music.dds"
 													}
 												}
-											}
-										}
-									}
-								}
-							}
-						}
-					}
-
-					unique_content_type_category_item = {
-						datacontext = "[GameLobbyDLCView.GetUniqueContentDescription]"
-						visible = "[GreaterThan_int32(UniqueContentDescription.GetLoadingScreensAmount, '(int32)0')]"
-
-						blockoverride "unique_content_type_category_icon" {
-							texture = "gfx/interface/icons/flat_icons/art_works.dds"
-						}
-						blockoverride "unique_content_type_category_text" {
-							text = "[UniqueContentDescription.GetLoadingScreensAmount]"
-						}
-						blockoverride "unique_content_type_category_tooltip" {
-							tooltipwidget = {
-								ContextualTooltipType = {
-									blockoverride "title_text" {
-										text = "LOADING_SCREENS_CONTENT_CATEGORY"
-									}
-									blockoverride "title_icon" {
-										icon = {
-											using = tooltip_title_icon_size
-											texture = "gfx/interface/icons/flat_icons/art_works.dds"
-										}
-									}
-									blockoverride "concept_link" {
-										visible = no
-									}
-									blockoverride "tooltip_content" {
-										TooltipListBase = {
-											TooltipScrolledContentSection = {
-												blockoverride "section_content" {
-													margin_right = 10
-													flowcontainer = {
-														spacing = 5
-														margin = { 5 5 }
-														wrap_count = 2
-														datamodel = "[UniqueContentDescription.GetLoadingScreenItems]"
-														item = {
-															loading_screen_item = {}
+												blockoverride "concept_link" {
+													visible = no
+												}
+												blockoverride "tooltip_content" {
+													TooltipListBase = {
+														TooltipScrolledContentSection = {
+															blockoverride "section_content" {
+																margin = { 5 5 }
+																datamodel = "[UniqueContentDescription.GetMusicTrackItems]"
+																item = {
+																	music_player_track_item = {}
+																}
+															}
 														}
 													}
 												}
@@ -271,45 +511,161 @@ basic_dialog_phoenix = {
 										}
 									}
 								}
-							}
-						}
-					}
 
-					unique_content_type_category_item = {
-						datacontext = "[GameLobbyDLCView.GetUniqueContentDescription]"
-						visible = "[GreaterThan_int32(UniqueContentDescription.GetPortraitAssetsAmount, '(int32)0')]"
+								unique_content_type_category_square_item = {
+									datacontext = "[GameLobbyDLCView.GetUniqueContentDescription]"
+									visible = "[GreaterThan_int32(UniqueContentDescription.GetLoadingScreensAmount, '(int32)0')]"
 
-						blockoverride "unique_content_type_category_icon" {
-							texture = "gfx/interface/icons/flat_icons/geography/characters.dds"
-						}
-						blockoverride "unique_content_type_category_text" {
-							text = "[UniqueContentDescription.GetPortraitAssetsAmount]"
-						}
-						blockoverride "unique_content_type_category_tooltip" {
-							tooltipwidget = {
-								ContextualTooltipType = {
-									blockoverride "title_text" {
-										text = "PORTRAIT_ASSETS_CONTENT_CATEGORY"
+									blockoverride "unique_content_type_category_icon" {
+										texture = "gfx/interface/icons/flat_icons/art_works.dds"
 									}
-									blockoverride "title_icon" {
-										icon = {
-											using = tooltip_title_icon_size
-											texture = "gfx/interface/icons/flat_icons/geography/characters.dds"
+									blockoverride "unique_content_type_category_title_text" {
+										text = "LOADING_SCREENS_CONTENT_CATEGORY"
+										default_format = "#e"
+									}
+									blockoverride "unique_content_type_category_text" {
+										text = "[UniqueContentDescription.GetLoadingScreensAmount]"
+										default_format = "#L"
+									}
+									blockoverride "unique_content_type_category_tooltip" {
+										tooltipwidget = {
+											ContextualTooltipType = {
+												blockoverride "title_text" {
+													text = "LOADING_SCREENS_CONTENT_CATEGORY"
+												}
+												blockoverride "title_icon" {
+													icon = {
+														using = tooltip_title_icon_size
+														texture = "gfx/interface/icons/flat_icons/art_works.dds"
+													}
+												}
+												blockoverride "concept_link" {
+													visible = no
+												}
+												blockoverride "tooltip_content" {
+													TooltipListBase = {
+														TooltipScrolledContentSection = {
+															blockoverride "section_content" {
+																margin_right = 10
+																flowcontainer = {
+																	spacing = 5
+																	margin = { 5 5 }
+																	wrap_count = 2
+																	datamodel = "[UniqueContentDescription.GetLoadingScreenItems]"
+																	item = {
+																		loading_screen_item = {}
+																	}
+																}
+															}
+														}
+													}
+												}
+											}
 										}
 									}
-									blockoverride "concept_link" {
-										visible = no
+								}
+
+								unique_content_type_category_square_item = {
+									datacontext = "[GameLobbyDLCView.GetUniqueContentDescription]"
+									visible = "[GreaterThan_int32(UniqueContentDescription.GetPortraitAssetsAmount, '(int32)0')]"
+
+									blockoverride "unique_content_type_category_icon" {
+										texture = "gfx/interface/icons/flat_icons/geography/characters.dds"
 									}
-									blockoverride "tooltip_content" {
-										TooltipScrolledContentSection = {
-											blockoverride "section_content" {
-												margin_right = 10
-												flowcontainer = {
-													wrap_count = 4
-													datamodel = "[UniqueContentDescription.GetPortraitAssetItems]"
-													item = {
-														portrait_asset_item = {}
+									blockoverride "unique_content_type_category_title_text" {
+										text = "PORTRAIT_ASSETS_CONTENT_CATEGORY"
+										default_format = "#e"
+									}
+									blockoverride "unique_content_type_category_text" {
+										text = "[UniqueContentDescription.GetPortraitAssetsAmount]"
+										default_format = "#L"
+									}
+									blockoverride "unique_content_type_category_tooltip" {
+										tooltipwidget = {
+											ContextualTooltipType = {
+												blockoverride "title_text" {
+													text = "PORTRAIT_ASSETS_CONTENT_CATEGORY"
+												}
+												blockoverride "title_icon" {
+													icon = {
+														using = tooltip_title_icon_size
+														texture = "gfx/interface/icons/flat_icons/geography/characters.dds"
 													}
+												}
+												blockoverride "concept_link" {
+													visible = no
+												}
+												blockoverride "tooltip_content" {
+													TooltipScrolledContentSection = {
+														blockoverride "section_content" {
+															margin_right = 10
+															flowcontainer = {
+																wrap_count = 4
+																datamodel = "[UniqueContentDescription.GetPortraitAssetItems]"
+																item = {
+																	portrait_asset_item = {}
+																}
+															}
+														}
+													}
+												}
+											}
+										}
+									}
+								}
+
+								unique_content_type_category_square_item = {
+									datacontext = "[GameLobbyDLCView.GetUniqueContentDescription]"
+
+									blockoverride "unique_content_type_category_icon" {
+										texture = "gfx/interface/icons/events/history.dds"
+									}
+									blockoverride "unique_content_type_category_title_text" {
+										text = "[events|e]"
+									}
+									blockoverride "unique_content_type_category_text" {
+										text = "[UniqueContentDescription.GetEventsAmountUniqueContent]"
+										default_format = "#L"
+									}
+									blockoverride "unique_content_type_category_tooltip" {
+										tooltipwidget = {
+											ContextualTooltipType = {
+												blockoverride "title_text" {
+													text = "COUNTRY_EVENTS_SPECIFIC_LOBBY_DESCRIPTION_TT"
+												}
+												blockoverride "title_icon" {
+													icon = {
+														using = tooltip_title_icon_size
+														using = history_texture
+													}
+												}
+												blockoverride "concept_link" {
+													text = "[country|E]"
+												}
+												blockoverride "tooltip_content" {
+													TooltipTextBlock = {
+														blockoverride "text" {
+															text = "[UniqueContentDescription.GetEventsUniqueContentDesc]"
+														}
+													}
+												}
+											}
+										}
+									}
+								}
+
+								datamodel = "[GameLobbyDLCView.GetUniqueContentTypeCategories]"
+								item = {
+									unique_content_type_category_square_item = {
+										blockoverride "unique_content_type_category_header" {
+											using = unique_content_type_category_header_bg
+										}
+
+										blockoverride "unique_content_type_category_tooltip" {
+											tooltipwidget = {
+												using = unique_content_type_category_tooltip_template
+												blockoverride "country_culture_datacontext" {
+													datacontext = "[GameLobbyDLCView.GetFirstRelatedCountry]"
 												}
 											}
 										}
@@ -317,185 +673,460 @@ basic_dialog_phoenix = {
 								}
 							}
 						}
-					}
 
-					unique_content_type_category_item = {
-						datacontext = "[GameLobbyDLCView.GetUniqueContentDescription]"
+						container = {
+							visible = no
+							using = bg_paper_card
 
-						blockoverride "unique_content_type_category_icon" {
-							texture = "gfx/interface/icons/events/history.dds"
-						}
-						blockoverride "unique_content_type_category_text" {
-							text = "[UniqueContentDescription.GetEventsAmountUniqueContent]"
-						}
-						blockoverride "unique_content_type_category_tooltip" {
-							tooltipwidget = {
-								ContextualTooltipType = {
-									blockoverride "title_text" {
-										text = "COUNTRY_EVENTS_SPECIFIC_LOBBY_DESCRIPTION_TT"
-									}
-									blockoverride "title_icon" {
-										icon = {
-											using = tooltip_title_icon_size
-											texture = "gfx/interface/icons/events/history.dds"
-										}
-									}
-									blockoverride "concept_link" {
-										text = "[country|E]"
-									}
-									blockoverride "tooltip_content" {
-										TooltipTextBlock = {
-											blockoverride "text" {
-												text = "[UniqueContentDescription.GetEventsUniqueContentDesc]"
+							# Background
+							flowcontainer = {
+								direction = vertical
+								datamodel = "[DataModelRepeatedItem(
+								Divide_int32(Add_int32(Add_int32(GetDataModelSize(GameLobbyDLCView.GetUniqueContentTypeCategories),
+								Add_int32(Add_int32(Add_int32('(int32)1', Select_int32(GreaterThan_int32(GameLobbyDLCView.GetUniqueContentDescription.GetPortraitAssetsAmount,'(int32)0'),'(int32)1','(int32)0')),
+								Select_int32(GreaterThan_int32(GameLobbyDLCView.GetUniqueContentDescription.GetLoadingScreensAmount,'(int32)0'),'(int32)1','(int32)0')),
+								Add_int32(Select_int32(GreaterThan_int32(GameLobbyDLCView.GetUniqueContentDescription.GetMusicTracksAmount,'(int32)0'),'(int32)1','(int32)0'),
+								Select_int32(GreaterThan_int32(GameLobbyDLCView.GetUniqueContentDescription.GetUnitIllustrationsAmount,'(int32)0'),'(int32)1','(int32)0')))
+								), '(int32)3'), '(int32)4')
+								)]"
+
+								item = {
+									flowcontainer = {
+										datamodel = "[DataModelRepeatedItem('(int32)4')]"
+										item = {
+											widget = {
+												size = { @[unique_content_width + 10] @unique_content_height }
+												widget = {
+													size = { 100% 100% }
+													visible = "[IsOdd_int32(Add_int32(PdxGuiWidget.GetIndexInDataModel, PdxGuiWidget.AccessParent.AccessParent.GetIndexInDataModel))]"
+													using = bg_text_mask_container_brown
+												}
 											}
 										}
 									}
 								}
 							}
-						}
-					}
 
-					datamodel = "[GameLobbyDLCView.GetUniqueContentTypeCategories]"
-					item = {
-						unique_content_type_category_item = {
-							blockoverride "unique_content_type_category_tooltip" {
-								tooltipwidget = {
-									using = unique_content_type_category_tooltip_template
-									blockoverride "country_culture_datacontext" {
-										datacontext = "[GameLobbyDLCView.GetFirstRelatedCountry]"
+							flowcontainer = {
+								wrap_count = 4
+								ignoreinvisible = yes
+								righttoleft = yes
+
+								unique_content_type_category_item = {
+									datacontext = "[GameLobbyDLCView.GetUniqueContentDescription]"
+									visible = "[GreaterThan_int32(UniqueContentDescription.GetUnitIllustrationsAmount, '(int32)0')]"
+
+									blockoverride "unique_content_type_category_icon" {
+										texture = "gfx/interface/icons/flat_icons/tabicons/military.dds"
+									}
+									blockoverride "unique_content_type_category_title_text" {
+										text = "UNIT_ILLUSTRATIONS_CONTENT_CATEGORY"
+										default_format = "#e"
+									}
+									blockoverride "unique_content_type_category_text" {
+										text = "[UniqueContentDescription.GetUnitIllustrationsAmount]"
+										default_format = "#L"
+									}
+									blockoverride "unique_content_type_category_tooltip" {
+										tooltipwidget = {
+											ContextualTooltipType = {
+												blockoverride "title_text" {
+													text = "UNIT_ILLUSTRATIONS_CONTENT_CATEGORY"
+												}
+												blockoverride "title_icon" {
+													icon = {
+														using = tooltip_title_icon_size
+														texture = "gfx/interface/icons/flat_icons/tabicons/military.dds"
+													}
+												}
+												blockoverride "concept_link" {
+													visible = no
+												}
+												blockoverride "tooltip_content" {
+													TooltipListBase = {
+														TooltipScrolledContentSection = {
+															blockoverride "section_content" {
+																flowcontainer = {
+																	margin = { 10 10 }
+																	spacing = 10
+																	wrap_count = 3
+																	datamodel = "[UniqueContentDescription.GetUnitIllustrationItems]"
+																	item = {
+																		unit_illustration_item = {}
+																	}
+																}
+															}
+														}
+													}
+												}
+											}
+										}
 									}
 								}
+
+								unique_content_type_category_item = {
+									datacontext = "[GameLobbyDLCView.GetUniqueContentDescription]"
+									visible = "[GreaterThan_int32(UniqueContentDescription.GetMusicTracksAmount, '(int32)0')]"
+
+									blockoverride "unique_content_type_category_icon" {
+										texture = "gfx/interface/icons/flat_icons/tabicons/music.dds"
+									}
+									blockoverride "unique_content_type_category_title_text" {
+										text = "MUSIC_CONTENT_CATEGORY"
+										default_format = "#e"
+									}
+									blockoverride "unique_content_type_category_text" {
+										text = "[UniqueContentDescription.GetMusicTracksAmount]"
+										default_format = "#L"
+									}
+									blockoverride "unique_content_type_category_tooltip" {
+										tooltipwidget = {
+											ContextualTooltipType = {
+												blockoverride "title_text" {
+													text = "MUSIC_CONTENT_CATEGORY"
+												}
+												blockoverride "title_icon" {
+													icon = {
+														using = tooltip_title_icon_size
+														texture = "gfx/interface/icons/flat_icons/tabicons/music.dds"
+													}
+												}
+												blockoverride "concept_link" {
+													visible = no
+												}
+												blockoverride "tooltip_content" {
+													TooltipListBase = {
+														TooltipScrolledContentSection = {
+															blockoverride "section_content" {
+																margin = { 5 5 }
+																datamodel = "[UniqueContentDescription.GetMusicTrackItems]"
+																item = {
+																	music_player_track_item = {}
+																}
+															}
+														}
+													}
+												}
+											}
+										}
+									}
+								}
+
+								unique_content_type_category_item = {
+									datacontext = "[GameLobbyDLCView.GetUniqueContentDescription]"
+									visible = "[GreaterThan_int32(UniqueContentDescription.GetLoadingScreensAmount, '(int32)0')]"
+
+									blockoverride "unique_content_type_category_icon" {
+										texture = "gfx/interface/icons/flat_icons/art_works.dds"
+									}
+									blockoverride "unique_content_type_category_title_text" {
+										text = "LOADING_SCREENS_CONTENT_CATEGORY"
+										default_format = "#e"
+									}
+									blockoverride "unique_content_type_category_text" {
+										text = "[UniqueContentDescription.GetLoadingScreensAmount]"
+										default_format = "#L"
+									}
+									blockoverride "unique_content_type_category_tooltip" {
+										tooltipwidget = {
+											ContextualTooltipType = {
+												blockoverride "title_text" {
+													text = "LOADING_SCREENS_CONTENT_CATEGORY"
+												}
+												blockoverride "title_icon" {
+													icon = {
+														using = tooltip_title_icon_size
+														texture = "gfx/interface/icons/flat_icons/art_works.dds"
+													}
+												}
+												blockoverride "concept_link" {
+													visible = no
+												}
+												blockoverride "tooltip_content" {
+													TooltipListBase = {
+														TooltipScrolledContentSection = {
+															blockoverride "section_content" {
+																margin_right = 10
+																flowcontainer = {
+																	spacing = 5
+																	margin = { 5 5 }
+																	wrap_count = 2
+																	datamodel = "[UniqueContentDescription.GetLoadingScreenItems]"
+																	item = {
+																		loading_screen_item = {}
+																	}
+																}
+															}
+														}
+													}
+												}
+											}
+										}
+									}
+								}
+
+								unique_content_type_category_item = {
+									datacontext = "[GameLobbyDLCView.GetUniqueContentDescription]"
+									visible = "[GreaterThan_int32(UniqueContentDescription.GetPortraitAssetsAmount, '(int32)0')]"
+
+									blockoverride "unique_content_type_category_icon" {
+										texture = "gfx/interface/icons/flat_icons/geography/characters.dds"
+									}
+									blockoverride "unique_content_type_category_title_text" {
+										text = "PORTRAIT_ASSETS_CONTENT_CATEGORY"
+										default_format = "#e"
+									}
+									blockoverride "unique_content_type_category_text" {
+										text = "[UniqueContentDescription.GetPortraitAssetsAmount]"
+										default_format = "#L"
+									}
+									blockoverride "unique_content_type_category_tooltip" {
+										tooltipwidget = {
+											ContextualTooltipType = {
+												blockoverride "title_text" {
+													text = "PORTRAIT_ASSETS_CONTENT_CATEGORY"
+												}
+												blockoverride "title_icon" {
+													icon = {
+														using = tooltip_title_icon_size
+														texture = "gfx/interface/icons/flat_icons/geography/characters.dds"
+													}
+												}
+												blockoverride "concept_link" {
+													visible = no
+												}
+												blockoverride "tooltip_content" {
+													TooltipScrolledContentSection = {
+														blockoverride "section_content" {
+															margin_right = 10
+															flowcontainer = {
+																wrap_count = 4
+																datamodel = "[UniqueContentDescription.GetPortraitAssetItems]"
+																item = {
+																	portrait_asset_item = {}
+																}
+															}
+														}
+													}
+												}
+											}
+										}
+									}
+								}
+
+								unique_content_type_category_item = {
+									datacontext = "[GameLobbyDLCView.GetUniqueContentDescription]"
+
+									blockoverride "unique_content_type_category_icon" {
+										texture = "gfx/interface/icons/events/history.dds"
+									}
+									blockoverride "unique_content_type_category_title_text" {
+										text = "COUNTRY_EVENTS_SPECIFIC_LOBBY_DESCRIPTION_TT"
+										default_format = "#e"
+									}
+									blockoverride "unique_content_type_category_text" {
+										text = "[UniqueContentDescription.GetEventsAmountUniqueContent]"
+										default_format = "#L"
+									}
+									blockoverride "unique_content_type_category_tooltip" {
+										tooltipwidget = {
+											ContextualTooltipType = {
+												blockoverride "title_text" {
+													text = "COUNTRY_EVENTS_SPECIFIC_LOBBY_DESCRIPTION_TT"
+												}
+												blockoverride "title_icon" {
+													icon = {
+														using = tooltip_title_icon_size
+														using = history_texture
+													}
+												}
+												blockoverride "concept_link" {
+													text = "[country|E]"
+												}
+												blockoverride "tooltip_content" {
+													TooltipTextBlock = {
+														blockoverride "text" {
+															text = "[UniqueContentDescription.GetEventsUniqueContentDesc]"
+														}
+													}
+												}
+											}
+										}
+									}
+								}
+
+								datamodel = "[GameLobbyDLCView.GetUniqueContentTypeCategories]"
+								item = {
+									unique_content_type_category_item = {
+										blockoverride "unique_content_type_category_tooltip" {
+											tooltipwidget = {
+												using = unique_content_type_category_tooltip_template
+												blockoverride "country_culture_datacontext" {
+													datacontext = "[GameLobbyDLCView.GetFirstRelatedCountry]"
+												}
+											}
+										}
+									}
+								}
+
+								blockoverride "unique_content_type_category_size" {
+									size = { @[unique_content_width + 10] @unique_content_height }
+								}
+							}
+
+							widget = {
+								size = { 100% 100% }
+								using = bg_cabinet_card_frame
 							}
 						}
 					}
+			
+					hbox = {
+						layoutpolicy_horizontal = expanding
 
-					blockoverride "unique_content_type_category_size" {
-						size = { @[unique_content_width + 10] @unique_content_height }
+						margin_left = 50
+						margin_right = 50
+						button_regular = {
+							visible = "[IsLobbyOpen]"
+							action_tooltip = {
+								title = "GAME_DLC_VISIT_STORE"
+								on_action = "[GameDLC.OpenURL]"
+							}
+
+							hbox = {
+								resizeparent = yes
+								margin = { 25 5 }
+								minimumsize = { 80 30 }
+								spacing = 10
+
+								icon = {
+									using = button_small_round_texture
+									frame = 1
+									size = { 30 30 }
+
+									icon = {
+										size = {20 20}
+										parentanchor = center
+										using = steam_logo_texture
+									}
+								}
+
+								text_single = {
+									autoresize = yes
+									text = "GAME_DLC_VISIT_STORE"
+								}
+							}
+
+							tooltipwidget = { BasicFunctionalTooltip = {}}
+						}
+
+						expand = {}
+
+						button_regular = {
+							using = button_resize_to_fit_text
+							margin = { 25 10 }
+							text = "CLOSE"
+
+							action_tooltip = {
+								title = "CLOSE"
+								on_action = "[GameLobbyDLCView.Close]"
+							}
+
+							tooltipwidget = { BasicFunctionalTooltip = {}}
+						}
 					}
 				}
 			}
 
 			hbox = {
 				layoutpolicy_horizontal = expanding
-				margin_left = 40
-				margin_right = 40
-				button_regular = {
-					visible = "[IsLobbyOpen]"
-					action_tooltip = {
-						title = "GAME_DLC_VISIT_STORE"
-						on_action = "[GameDLC.OpenURL]"
-					}
-
-					hbox = {			
-						resizeparent = yes
-						margin = { 25 5 }
-						minimumsize = { 80 30 }
-						spacing = 10
-
-						icon = {
-							texture = "gfx/interface/buttons/button_small_round.dds"
-							framesize = { 42 42 }
-							frame = 1
-							size = { 30 30 }
-
-							icon = {
-								size = {20 20}
-								parentanchor = center
-								texture =  "gfx/interface/logos/steam_logo.dds"
-							}
-						}
-
-						text_single = {
-							autoresize = yes
-							text = "GAME_DLC_VISIT_STORE"
-						}
-					}
-
-					tooltipwidget = { BasicFunctionalTooltip = {}}
-				}
-
-				expand = {}
-
-				button_regular = {
-					using = button_resize_to_fit_text
-					margin = { 25 10 }
-					text = "CLOSE"
-
-					action_tooltip = {
-						title = "CLOSE"
-						on_action = "[GameLobbyDLCView.Close]"
-					}
-
-					tooltipwidget = { BasicFunctionalTooltip = {}}
-				}
+				minimumsize = { -1 50 }
 			}
 		}
 	}
+
 	widget = {
-		size = { 710 100% }
+		size = { 100% 100% }
 		parentanchor = top|hcenter
 		position = { 0 8 }
-		
-		background = {
-			texture = "gfx/interface/component_decoration/fate_of_the_phoenix/rise_of_the_phoenix_flavor.dds"
-			spriteborder_top = 200
-			spriteborder_bottom = 400
-			spriteType = corneredstretched
-			texture_density = 2
-			margin_bottom = 30
-		}
-		
-		icon = {
-			parentanchor = top|hcenter
-			position = { 0 -3 }
-			size = { 570 115 }
-			texture = "gfx/interface/component_decoration/fate_of_the_phoenix/top_banner.dds"
-		}
 
-		widget = {
-			parentanchor = top|hcenter
-			position = {0 6}
+		hbox = {
+			margin = { -52 0 }
+			widget = {
+				using = layoutpolicy_expanding
 
-			size = { 475 77 }
-			vbox = {
-				layoutpolicy_horizontal = expanding
-				margin = { 30 10 }
-				spacing = 3
-
-				text_single = {
-					autoresize = yes
-					using = Font_Size_Big
-					default_format = "#yellow_titles"
-					maximumsize = { 510 -1 }
-					multiline = no
-					align = center
-					text = "[GameDLC.GetName]"
-					using = Font_Type_Headers
+				background = {
+					texture = "gfx/interface/component_decoration/fate_of_the_phoenix/rise_of_the_phoenix_flavor.dds"
+					spriteborder_left = 850
+					spriteborder_right = 850
+					spriteborder_top = 200
+					spriteborder_bottom = 400
+					spriteType = corneredstretched
+					texture_density = 2
+					margin_bottom = 30
 				}
 
-				text_single = {
-					autoresize = yes
-					using = Font_Size_Medium
-					default_format = "#yellow_titles"
-					maximumsize = { 510 -1 }
-					multiline = no
-					align = center
-					text = "[GameDLC.GetCategoryKey]"
-					using = Font_Type_Headers
+				widget = {
+					parentanchor = top|hcenter
+					position = { 0 -3 }
+					size = { 100% 115 }
+					hbox = {
+						margin = { 70 0 }
+						icon = {
+							size = { -1 -1 }
+							using = layoutpolicy_expanding
+
+							texture = "gfx/interface/component_decoration/fate_of_the_phoenix/top_banner.dds"
+							spriteType = corneredstretched
+							spriteborder_left = 60
+							spriteborder_right = 60
+							texture_density = 3
+						}
+					}
+
+					hbox = {
+						margin = { 120 0 }
+						margin_bottom = 15
+						widget = {
+							using = layoutpolicy_expanding
+							vbox = {
+								layoutpolicy_horizontal = expanding
+								spacing = 3
+
+								expand = {}
+
+								text_single = {
+									layoutpolicy_horizontal = expanding
+									using = Font_Size_Big
+									default_format = "#yellow_titles"
+									multiline = no
+									align = center
+									text = "[GameDLC.GetName]"
+									using = Font_Type_Headers
+								}
+
+								text_single = {
+									layoutpolicy_horizontal = expanding
+									using = Font_Size_Medium
+									default_format = "#yellow_titles"
+									multiline = no
+									align = center
+									text = "[GameDLC.GetCategoryKey]"
+									using = Font_Type_Headers
+								}
+
+								expand = {}
+							}
+
+							button_close_alt = {
+								parentanchor = vcenter|right
+								position = { 0 0 }
+								blockoverride "close_on_action" { on_action = "[GameLobbyDLCView.Close]" }
+							}
+						}
+					}
 				}
 			}
-		}	
-	} 
-	
-	
-	widget = {
-		parentanchor = top|right
-		position = { -30 0 }
-		size = { 57 57 }
-
-		button_close_alt = {
-			blockoverride "close_on_action" { on_action = "[GameLobbyDLCView.Close]" }
 		}
 	}
-
 }
