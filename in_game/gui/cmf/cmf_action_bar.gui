@@ -658,15 +658,13 @@ types cmf_action_bar {
         block "action_bar_button_tooltip" {
             tooltipwidget = {
                 ContextualTooltipType = {
-                    lowpriotextcontext = "[Scope.GetFlagName]"
-                    ontextcontextchanged = "[SetCStringFromTextContext(PdxGuiWidget.AccessSelf)]"
                     blockoverride "title_text" {
-                        text = "[Localize(Concatenate(CString.GetString, '_name'))]"
+                        text = "[Localize(Concatenate(Scope.GetFlagName, '_name'))]"
                     }
                     blockoverride "tooltip_content" {
                         TooltipTextBlock = {
                             blockoverride "text" {
-                                text = "[Localize(Concatenate(CString.GetString, '_tooltip'))]"
+                                text = "[Localize(Concatenate(Scope.GetFlagName, '_tooltip'))]"
                             }
                         }
                     }
@@ -718,15 +716,13 @@ types cmf_action_bar {
         block "action_bar_button_tooltip" {
             tooltipwidget = {
                 ContextualTooltipType = {
-                    lowpriotextcontext = "[Scope.GetFlagName]"
-                    ontextcontextchanged = "[SetCStringFromTextContext(PdxGuiWidget.AccessSelf)]"
                     blockoverride "title_text" {
-                        text = "[Localize(Concatenate(CString.GetString, '_name'))]"
+                        text = "[Localize(Concatenate(Scope.GetFlagName, '_name'))]"
                     }
                     blockoverride "tooltip_content" {
                         TooltipTextBlock = {
                             blockoverride "text" {
-                                text = "[Localize(Concatenate(CString.GetString, '_tooltip'))]"
+                                text = "[Localize(Concatenate(Scope.GetFlagName, '_tooltip'))]"
                             }
                         }
                     }
