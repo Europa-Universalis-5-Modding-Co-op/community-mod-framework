@@ -20,6 +20,7 @@
 			texture =  "gfx/interface/logos/steam_logo.dds"
 		}
 
+		# CMF: Main menu marker
 		state = {
 			name = cmf_marker_init
 			trigger_on_create = yes
@@ -43,6 +44,7 @@ template sdk_button_style_template {
 		}
 	}
 
+	# CMF: Main menu marker
 	state = {
 		name = cmf_marker_init_2
 		trigger_on_create = yes

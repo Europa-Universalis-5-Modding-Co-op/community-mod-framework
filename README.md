@@ -66,6 +66,7 @@ The goal is to provide mods that make use of it, new ways to show content or hoo
 - [Bahmut](https://steamcommunity.com/id/Bahmut/)
 - [CaesarVincens](https://steamcommunity.com/id/caesarvincens)
 - [Conner](https://steamcommunity.com/id/ARealConner/)
+- [Duhan](https://steamcommunity.com/id/duhann12/)
 - [Glorp](https://steamcommunity.com/id/clickypoo)
 - [Pickle](https://steamcommunity.com/id/pickled-dev)
 - [RomanImperator](https://steamcommunity.com/id/romaimperator)

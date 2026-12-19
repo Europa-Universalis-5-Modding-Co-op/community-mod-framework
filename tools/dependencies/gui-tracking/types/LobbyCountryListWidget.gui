@@ -24,7 +24,7 @@
 				blockoverride "window_header_alt_color_texture"{
 					using = color_default_brown_texture
 				}
-			
+
 				blockoverride "header_text" {
 					text = "SELECT_TITLE_FRONTEND"
 				}
@@ -114,12 +114,12 @@
 													}
 
 													background = {
-														texture = "gfx/interface/colors/mid_blue.dds"
+														using = color_mid_blue_texture
 														margin = {0 0}
 														alpha = 0.8
 
 														modify_texture = {
-															texture = "gfx/interface/component_masks/mask_fade_horizontal.dds"
+															using = bg_mask_fade_horizontal_texture
 															blend_mode = alphamultiply
 															mirror = horizontal
 														}
@@ -247,6 +247,7 @@
 																		blockoverride "concept_link" {
 																			text = "[country|E]"
 																		}
+																		# CMF: avoids a tooltip error
 																		lowpriotextcontext = "[Country.GetDifficultyLevelDesc]"
 																	}
 																}
@@ -272,7 +273,7 @@
 																		blockoverride "title_icon" {
 
 																			country_flag_mid = {
-																				size = { 53 40 }
+																				size = { 53 35 }
 																			}
 																		}
 
@@ -314,7 +315,7 @@
 											}
 										}
 										country_flag_mid = {
-											size = { 82 62 }
+											size = { 82 55 }
 											parentanchor = left|vcenter
 											position = {0 0}
 
@@ -329,6 +330,20 @@
 			}
 
 			expand = {}
+		}
+
+		widget = {
+			parentanchor = right
+			size = { 40 40 }
+
+			ui_direction_button_holder_right = {}
+
+			button_close_alt = {
+				blockoverride "close_on_action" {
+					on_action = "[GameLobby.Vars.SetOrToggle('tab','country_list')]"
+				}
+				blockoverride "close_inputaction" {}
+			}
 		}
 
 		window_bottom_paper_template = {}

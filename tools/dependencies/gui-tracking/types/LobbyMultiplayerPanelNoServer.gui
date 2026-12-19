@@ -105,7 +105,7 @@
 										icon = {
 											size = { 27 27 }
 											parentanchor = center
-											texture = "gfx/interface/icons/map_subdivisons/locked.dds"
+											using = locked_texture
 											glow = {
 												name = "drop_shadow"
 												glow_radius = 3
@@ -167,7 +167,7 @@
 										icon = {
 											size = { 27 27 }
 											parentanchor = center
-											texture = "gfx/interface/icons/map_subdivisons/unlocked.dds"
+											using = unlocked_texture
 											glow = {
 												name = "drop_shadow"
 												glow_radius = 3
@@ -211,11 +211,23 @@
 						}
 
 						button_checkbox = {
+							tooltipmeta = {
+								title = "JOMINI_MULTIPLAYER_GUI_AUTO_ACCEPT"
+							}
 							action_tooltip = {
 								title = "JOMINI_MULTIPLAYER_GUI_AUTO_ACCEPT"
+								description = "JOMINI_MULTIPLAYER_GUI_AUTO_ACCEPT_TT"
 								on_action = "[GameLobby.ToggleAutoAccept]"
 							}
-							tooltipwidget = { BasicFunctionalTooltip = {} }
+							tooltipwidget = {
+								using = action_tooltip_pop_out
+								blockoverride "title_icon" {
+									icon = {
+										using = tooltip_title_icon_size
+										using = players_texture
+									}
+								}
+							}
 							down = "[GameLobby.IsAutoAccept]"
 						}
 
@@ -231,9 +243,10 @@
 									blockoverride "title_icon" {
 										icon = {
 											using = tooltip_title_icon_size
-											texture = "gfx/interface/icons/players.dds"
+											using = players_texture
 										}
 									}
+									# CMF: avoids a tooltip error
 									lowpriotextcontext = "JOMINI_MULTIPLAYER_GUI_AUTO_ACCEPT_TT"
 								}
 							}

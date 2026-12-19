@@ -102,7 +102,10 @@ _cmm_register_dropdown_setting_internal = {
 # - setting (key): Composite setting key `<mod_id>__<setting_id>`.
 cmm_set_dropdown_multiselector = {
 	if = {
-		limit = { is_key_in_variable_map = { name = cmm_dropdown_multiselector target = flag:$setting$ } }
+		limit = {
+			has_variable_map = cmm_dropdown_multiselector
+			is_key_in_variable_map = { name = cmm_dropdown_multiselector target = flag:$setting$ }
+		}
 		remove_from_variable_map = { name = cmm_dropdown_multiselector key = flag:$setting$ }
 	}
 	add_to_variable_map = { name = cmm_dropdown_multiselector key = flag:$setting$ value = 1 }

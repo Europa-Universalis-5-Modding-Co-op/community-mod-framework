@@ -541,9 +541,6 @@ types cmf_action_bar {
                     Or(Not(GetPlayer.MakeScope.GetVariableFromVariableMap('cmm', MakeScopeFlag('cmf_core__action_bar_buttons_i1_f1')).IsSet), EqualTo_CFixedPoint(GetPlayer.MakeScope.GetVariableFromVariableMap('cmm', MakeScopeFlag('cmf_core__action_bar_buttons_i1_f1')).GetValue, '(CFixedPoint)1'))
                 )]"
             }
-            blockoverride "base_color" {
-                using = color_intense_bg_blue_texture
-            }
             blockoverride "icon" {
                 icon = {
                     size = { 20 20 }
@@ -582,9 +579,6 @@ types cmf_action_bar {
                     And(GameIsMultiplayer, Not(IsHost)),
                     Or(Not(GetPlayer.MakeScope.GetVariableFromVariableMap('cmm', MakeScopeFlag('cmf_core__action_bar_buttons_i1_f1')).IsSet), EqualTo_CFixedPoint(GetPlayer.MakeScope.GetVariableFromVariableMap('cmm', MakeScopeFlag('cmf_core__action_bar_buttons_i1_f1')).GetValue, '(CFixedPoint)1'))
                 )]"
-            }
-            blockoverride "base_color" {
-                using = color_intense_bg_blue_texture
             }
             blockoverride "icon" {
                 icon = {
@@ -664,15 +658,13 @@ types cmf_action_bar {
         block "action_bar_button_tooltip" {
             tooltipwidget = {
                 ContextualTooltipType = {
-                    lowpriotextcontext = "[Scope.GetFlagName]"
-                    ontextcontextchanged = "[SetCStringFromTextContext(PdxGuiWidget.AccessSelf)]"
                     blockoverride "title_text" {
-                        text = "[Localize(Concatenate(CString.GetString, '_name'))]"
+                        text = "[Localize(Concatenate(Scope.GetFlagName, '_name'))]"
                     }
                     blockoverride "tooltip_content" {
                         TooltipTextBlock = {
                             blockoverride "text" {
-                                text = "[Localize(Concatenate(CString.GetString, '_tooltip'))]"
+                                text = "[Localize(Concatenate(Scope.GetFlagName, '_tooltip'))]"
                             }
                         }
                     }
@@ -724,15 +716,13 @@ types cmf_action_bar {
         block "action_bar_button_tooltip" {
             tooltipwidget = {
                 ContextualTooltipType = {
-                    lowpriotextcontext = "[Scope.GetFlagName]"
-                    ontextcontextchanged = "[SetCStringFromTextContext(PdxGuiWidget.AccessSelf)]"
                     blockoverride "title_text" {
-                        text = "[Localize(Concatenate(CString.GetString, '_name'))]"
+                        text = "[Localize(Concatenate(Scope.GetFlagName, '_name'))]"
                     }
                     blockoverride "tooltip_content" {
                         TooltipTextBlock = {
                             blockoverride "text" {
-                                text = "[Localize(Concatenate(CString.GetString, '_tooltip'))]"
+                                text = "[Localize(Concatenate(Scope.GetFlagName, '_tooltip'))]"
                             }
                         }
                     }
