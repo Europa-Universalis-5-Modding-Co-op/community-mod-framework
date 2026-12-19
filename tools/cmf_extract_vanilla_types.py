@@ -17,6 +17,7 @@ Usage:
     python tools/cmf_extract_vanilla_types.py                 # standard EU5 install
     python tools/cmf_extract_vanilla_types.py -b              # closed beta (Project Caesar Review)
     python tools/cmf_extract_vanilla_types.py --game-dir DIR  # explicit game directory
+    python tools/cmf_extract_vanilla_types.py -s              # also strip unmodified vanilla copies from mod files
 """
 
 import argparse
@@ -76,6 +77,7 @@ VANILLA_FILES = [
 ]
 
 BOM = "\ufeff"
+MARKER = "CMF:"
 
 TYPE_DEF_RE = re.compile(r'^type\s+(?:"([^"]+)"|(\w+))\s*=')
 TEMPLATE_RE = re.compile(r'^template\s+(?:"([^"]+)"|(\w+))')
@@ -179,6 +181,162 @@ def collect_mod_definitions():
                 i += 1
 
     return mod_types, mod_templates
+
+
+def _types_block_body_start(lines, start, end):
+    """Return the index of the first line inside a types block's opening brace."""
+    depth = 0
+    for idx in range(start, end):
+        delta, has_open = parse_braces(lines[idx])
+        depth += delta
+        if has_open and depth >= 1:
+            return idx + 1
+    return end
+
+
+def iter_definitions(lines):
+    """Yield every top-level template and every type inside a top-level types block.
+
+    Each item is a dict with kind, name, start and end (the definition's lines),
+    comment_start (where the comment lines directly above it begin), and for a
+    type the enclosing block's block_start and block_end.
+    """
+    i = 0
+    while i < len(lines):
+        stripped = lines[i].strip()
+
+        if not stripped or stripped.startswith("#"):
+            i += 1
+            continue
+
+        match = TEMPLATE_RE.match(stripped)
+        if match:
+            end = find_block_end(lines, i)
+            yield {
+                "kind": "template",
+                "name": _name_from_match(match),
+                "start": i,
+                "end": end,
+                "comment_start": _comment_start(lines, i, 0),
+            }
+            i = end
+            continue
+
+        if stripped.startswith("types "):
+            block_end = find_block_end(lines, i)
+            body_start = _types_block_body_start(lines, i, block_end)
+            j = body_start
+            while j < block_end - 1:
+                inner = lines[j].strip()
+                if not inner or inner.startswith("#"):
+                    j += 1
+                    continue
+                type_end = find_block_end(lines, j)
+                match = TYPE_DEF_RE.match(inner)
+                if match:
+                    yield {
+                        "kind": "type",
+                        "name": _name_from_match(match),
+                        "start": j,
+                        "end": type_end,
+                        "comment_start": _comment_start(lines, j, body_start),
+                        "block_start": i,
+                        "block_end": block_end,
+                    }
+                j = type_end if "{" in inner else j + 1
+            i = block_end
+            continue
+
+        i = find_block_end(lines, i) if "{" in stripped else i + 1
+
+
+def _comment_start(lines, start, floor):
+    """Return the first line of the comment run directly above `start`."""
+    i = start
+    while i > floor and lines[i - 1].strip().startswith("#"):
+        i -= 1
+    return i
+
+
+def _normalize(lines):
+    """Return a definition's lines with indentation, line endings and blank lines ignored."""
+    return tuple(line.strip() for line in lines if line.strip())
+
+
+def collect_vanilla_definitions(game_gui_dir):
+    """Map each type and template the extracts publish to its normalized vanilla bodies."""
+    definitions = {}
+    for filename in VANILLA_FILES:
+        path = game_gui_dir / filename
+        if not path.exists():
+            continue
+        lines = path.read_text(encoding="utf-8-sig").split("\n")
+        for d in iter_definitions(lines):
+            body = _normalize(lines[d["start"]:d["end"]])
+            definitions.setdefault((d["kind"], d["name"]), set()).add(body)
+    return definitions
+
+
+def find_unmodified_definitions(vanilla_definitions):
+    """Find mod definitions identical to the vanilla ones the extracts publish.
+
+    Returns {mod file path: [definition dicts]}. A definition with a marker
+    comment directly above it, or whose name vanilla defines more than one
+    way, is never reported.
+    """
+    found = {}
+    for gui_file in sorted(MOD_GUI_DIR.rglob("*.gui")):
+        if gui_file.is_relative_to(OUTPUT_DIR):
+            continue
+        try:
+            lines = gui_file.read_text(encoding="utf-8-sig").split("\n")
+        except (OSError, UnicodeDecodeError):
+            continue
+        for d in iter_definitions(lines):
+            bodies = vanilla_definitions.get((d["kind"], d["name"]))
+            if not bodies or len(bodies) != 1:
+                continue
+            if any(MARKER in line for line in lines[d["comment_start"]:d["start"]]):
+                continue
+            if _normalize(lines[d["start"]:d["end"]]) in bodies:
+                found.setdefault(gui_file, []).append(d)
+    return found
+
+
+def strip_definitions(gui_file, definitions):
+    """Remove the given definitions from a mod file, and any types block they empty."""
+    raw = gui_file.read_bytes().decode("utf-8")
+    has_bom = raw.startswith(BOM)
+    lines = raw.removeprefix(BOM).split("\n")
+
+    remove = set()
+    for d in definitions:
+        remove.update(range(d["comment_start"], d["end"]))
+
+    blocks = {}
+    for d in iter_definitions(lines):
+        if d["kind"] == "type":
+            blocks.setdefault((d["block_start"], d["block_end"]), []).append(d)
+    for (block_start, block_end), types in blocks.items():
+        if all(set(range(t["start"], t["end"])) <= remove for t in types):
+            remove.update(range(_comment_start(lines, block_start, 0), block_end))
+
+    kept = []
+    after_removal = False
+    for idx, line in enumerate(lines):
+        if idx in remove:
+            after_removal = True
+            continue
+        if after_removal and not line.strip() and kept and (
+            not kept[-1].strip() or kept[-1].strip().endswith("{")
+        ):
+            after_removal = False
+            continue
+        after_removal = False
+        kept.append(line)
+
+    text = "\n".join(kept)
+    gui_file.write_bytes(((BOM if has_bom else "") + text).encode("utf-8"))
 
 
 def filter_types_block(block_lines, mod_types):
@@ -370,7 +528,7 @@ def process_file(filename, game_gui_dir, mod_types, mod_templates):
 
     header = [
         f"# Vanilla types and templates extracted from {filename}",
-        "# Auto-generated by tools/extract_vanilla_types.py",
+        "# Auto-generated by tools/cmf_extract_vanilla_types.py",
         "",
     ]
 
@@ -455,12 +613,33 @@ def main():
         help="EU5 game directory to read vanilla files from "
              "(overrides config.toml and auto-detection).",
     )
+    parser.add_argument(
+        "-s",
+        "--strip-unmodified",
+        action="store_true",
+        help="Remove mod copies of vanilla types and templates that are identical "
+             "to vanilla, so the extracts publish them instead.",
+    )
     args = parser.parse_args()
 
     game_gui_dir = _resolve_game_gui_dir(args)
     if not game_gui_dir.is_dir():
         print(f"ERROR: GUI directory not found: {game_gui_dir}")
         return 1
+
+    unmodified = find_unmodified_definitions(collect_vanilla_definitions(game_gui_dir))
+    if unmodified:
+        verb = "Stripping" if args.strip_unmodified else "Found"
+        print(f"{verb} unmodified vanilla definitions in mod files:")
+        for gui_file, definitions in unmodified.items():
+            print(f"  {gui_file.relative_to(PROJECT_ROOT).as_posix()}")
+            for d in definitions:
+                print(f"    {d['kind']} {d['name']}")
+            if args.strip_unmodified:
+                strip_definitions(gui_file, definitions)
+        if not args.strip_unmodified:
+            print("Run with --strip-unmodified to remove them and extract them instead.")
+        print()
 
     if OUTPUT_DIR.exists():
         for f in OUTPUT_DIR.glob("*.gui"):
