@@ -3,11 +3,11 @@ Framework de Mods da Comunidade - 1.4 Rio Salado / Community Mod Framework - 1.4
 ===WORKSHOP_DESCRIPTION===
 [i]You are on the DeepL-Generated Portuguese (Brazil) Page. [url=https://steamcommunity.com/sharedfiles/filedetails/?id=$item-id$&l=english]Click here for the Native English Page.[/url][/i]
 
-O [b]Community Mod Framework (CMF)[/b] é um mod utilitário que visa melhorar a interoperabilidade entre mods, fornecendo aos modders ferramentas para a criação de novas funcionalidades.
+O [b]Community Mod Framework (CMF)[/b] é um mod utilitário que visa melhorar a interoperabilidade entre mods, fornecendo aos modders ferramentas para criar novas funcionalidades.
 
 [img]https://raw.githubusercontent.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/main/assets/images/cmf/CMF_Banner.png[/img]
 
-[b]O CMF deve ser carregado primeiro em sua ordem de carregamento de mods.[/b]
+[b]O CMF deve ser carregado primeiro na sua ordem de carregamento de mods.[/b]
 
 Qualquer dúvida, sinta-se à vontade para entrar em contato no Discord do EU5 Mod Coop: https://discord.gg/aqAAcCZsY7
 
@@ -15,29 +15,29 @@ Qualquer dúvida, sinta-se à vontade para entrar em contato no Discord do EU5 M
 [list]
  [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/Community-Mod-Menu]Community Mod Menu (CMM):[/url][/b] Um menu de mods compartilhado dentro do jogo. Autores de mods registram configurações dinamicamente através de uma API simples.
   [list]
-   [*]Configurações de alternância (toggle), botão, numérico, controle deslizante (clique duplo para arrastar), menu suspenso (dropdown), texto (apenas singleplayer) e lista.
-   [*]Abas por mod, sub-abas, grupos e busca.
-   [*]Grupos de configurações recolhíveis.
-   [*]Configurações globais com edição exclusiva pelo host no modo multijogador.
-   [*]Redefinir para os Padrões (todos os mods ou apenas o mod selecionado).
-   [*]Janela arrastável.
-   [*]Pode ser aberto pelo menu de escape no jogo. Ou através de um atalho de teclado ('m' por padrão, pode ser redefinido).
-   [*]Abre sem nenhum país selecionado no lobby de seleção de países e no modo observador, mostrando os valores do seu último país. As configurações não podem ser alteradas até que você tenha um país.
-   [*][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/CMM-Visual-Editor]CMM Visual Editor[/url]: ferramenta baseada em navegador para criar o seu menu de mod.
+   [*]Configurações de alternância (toggle), botão, numérico, controle deslizante (clique duplo para arrastar), menu suspenso, texto (apenas singleplayer) e lista
+   [*]Abas por mod, sub-abas, grupos e busca
+   [*]Grupos de configurações recolhíveis
+   [*]Configurações globais com edição exclusiva pelo host no modo multijogador
+   [*]Redefinir para os padrões (todos os mods ou apenas o mod selecionado)
+   [*]Janela arrastável
+   [*]Pode ser aberto pelo menu de escape no jogo. Ou via atalho de teclado ('m' por padrão, pode ser redefinido).
+   [*]Abre sem nenhum país selecionado, no lobby de seleção de país e no modo observador, mostrando os valores do seu último país. As configurações não podem ser alteradas até que você tenha um país.
+   [*][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/CMM-Visual-Editor]CMM Visual Editor[/url]: ferramenta baseada em navegador para criar seu menu de mod
   [/list]
  [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/Custom-Alerts]Alertas Personalizados:[/url][/b] Crie e exiba alertas personalizados na barra de alertas através de chaves de localização, com ações configuráveis de clique esquerdo e as opções de ocultar e silenciar no estilo vanilla.
  [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/Action-Bar]Barra de Ações:[/url][/b] Adicione botões personalizados na barra de ações com chaves de localização.
- [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/Mod-Banners]Banners de Mod:[/url][/b] Exiba seu mod como um banner na tela de lobby pré-jogo, com um ícone, nome e descrição. Ative usando cmf_register_lobby_banner.
- [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/On-Action-Hooks#country-transfer]Transferência de País:[/url][/b] As configurações do CMM são transferidas automaticamente ao trocar de país (trocas de tag, herança, etc.).
- [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/is_host-Trigger]Trigger is_host:[/url][/b] Verifica se o país atual é controlado pelo jogador host.
- [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/is_host-Trigger#cmf_can_use_unrestricted_tools]Alternância de Ferramentas Irrestritas:[/url][/b] Restrinja funcionalidades limitadas por trás de uma configuração "Habilitar Ferramentas Irrestritas" (trigger cmf_can_use_unrestricted_tools, flag por configuração cmm_set_requires_unrestricted_tools_enabled). Disponível apenas para o host no multijogador.
- [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/Mod-Detection]Detecção de Mod:[/url][/b] Verifique se outro mod está ativo com o trigger cmf_is_mod_active, ou se estava ativo quando o jogo foi iniciado com cmf_was_mod_active_at_game_start.
- [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/Warning-Suppression]Efeito cmf_suppress:[/url][/b] Suprime avisos da engine do tipo "used but never set" e "set but never used" com uma única chamada de efeito.
+ [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/Mod-Banners]Banners de Mod:[/url][/b] Exiba seu mod como um banner na tela do lobby pré-jogo, com ícone, nome e descrição. Ative com cmf_register_lobby_banner.
+ [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/On-Action-Hooks#country-transfer]Transferência de País:[/url][/b] As configurações do CMM são transferidas automaticamente ao trocar de país (troca de tags, herança, etc.).
+ [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/is_host-Trigger]Gatilho is_host:[/url][/b] Verifica se o país atual é controlado pelo jogador host.
+ [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/is_host-Trigger#cmf_can_use_unrestricted_tools]Alternância de Ferramentas Irrestritas:[/url][/b] Restrinja funcionalidades por trás da configuração "Enable Unrestricted Tools" (gatilho cmf_can_use_unrestricted_tools, flag cmm_set_requires_unrestricted_tools_enabled por configuração). Disponível apenas para o host no multijogador.
+ [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/Mod-Detection]Detecção de Mod:[/url][/b] Verifique se outro mod está ativo com o gatilho cmf_is_mod_active, ou se estava ativo quando o jogo foi iniciado com cmf_was_mod_active_at_game_start.
+ [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/Warning-Suppression]Efeito cmf_suppress:[/url][/b] Suprima os avisos do motor "used but never set" e "set but never used" com uma única chamada de efeito.
  [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/GUI-Macros]Macros de GUI:[/url][/b] Macros de operadores lógicos Nand, Nor e Xor.
- [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/Improved-Vanilla-Top-Level-Widget-Overrides]Sobrescrições de Widgets de Topo Vanilla Melhoradas:[/url][/b] Sobrescreva um widget de topo vanilla (lateralviews, topbar, entradas do outliner e mais) sem copiar cada tipo e modelo do seu arquivo. O CMF inclui as definições extraídas, então sua sobrescrição precisa apenas do widget em si.
- [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/On-Action-Hooks]Hooks de On-Action:[/url][/b] Hooks de carregamento de save (on_game_load, on_game_load_after_lobby) e variantes de país humano para o início do jogo e carregamento de save. Também inclui pulsos anuais e mensais compartilhados para jogadores humanos.
- [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/Mod-Action-Log]Log de Ações de Mod:[/url][/b] Log global no jogo para registrar ações de mod (ex: ações de ferramenta de host no multijogador, já que o log não pode ser limpo no MP).
- [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-toolkit]Community Mod Toolkit (CMT):[/url][/b] Um conjunto complementar de ferramentas de desenvolvimento, como um modelo de mod, uploader da workshop e tradutor de mod.
+ [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/Improved-Vanilla-Top-Level-Widget-Overrides]Sobrescrições de Widgets de Nível Superior Vanilla Melhoradas:[/url][/b] Sobrescreva um widget de nível superior original (lateralviews, topbar, entradas do outliner e mais) sem copiar cada tipo e modelo de seu arquivo. O CMF inclui as definições extraídas, então sua sobrescrição precisa apenas do widget em si.
+ [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/On-Action-Hooks]Ganchos On-Action:[/url][/b] Ganchos de carregamento de save (on_game_load, on_game_load_after_lobby) e variantes de países humanos para início de jogo e carregamento de save. Também inclui pulsos compartilhados anuais e mensais para jogadores humanos.
+ [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/Mod-Action-Log]Log de Ações de Mod:[/url][/b] Log global dentro do jogo para registrar ações de mods (ex: ações de ferramentas do host no multijogador, já que o log não pode ser limpo no MP).
+ [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-toolkit]Community Mod Toolkit (CMT):[/url][/b] Um conjunto complementar de ferramentas de desenvolvimento, como um modelo de mod, uploader para a workshop e tradutor de mods.
 [/list]
 
 [h1]Documentação[/h1]
@@ -47,23 +47,24 @@ Qualquer dúvida, sinta-se à vontade para entrar em contato no Discord do EU5 M
  [*][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework]Repositório no GitHub[/url]
 [/list]
 
-[h1]Colaboradores[/h1]
+[h1]Contribuidores[/h1]
 [list]
  [*][url=https://steamcommunity.com/id/Bahmut]Bahmut[/url]
  [*][url=https://steamcommunity.com/id/caesarvincens]CaesarVincens[/url]
  [*][url=https://steamcommunity.com/id/ARealConner]Conner[/url]
+ [*][url=https://steamcommunity.com/id/duhann12]Duhan[/url]
  [*][url=https://steamcommunity.com/id/clickypoo]Glorp[/url]
  [*][url=https://steamcommunity.com/id/pickled-dev]Pickle[/url]
  [*][url=https://steamcommunity.com/id/romaimperator]RomanImperator[/url]
 [/list]
 
-[h1]Mods que utilizam o CMF[/h1]
+[h1]Mods que usam o CMF[/h1]
 [list]
- [*]Veja a [url=https://steamcommunity.com/workshop/filedetails/?id=3691456335]Coleção de Mods que utilizam o Community Mod Framework[/url]
+ [*]Veja a [url=https://steamcommunity.com/workshop/filedetails/?id=3691456335]Coleção de Mods que usam o Community Mod Framework[/url]
 [/list]
 
-[h1]Registro de Alterações:[/h1]
-Veja as [url=https://steamcommunity.com/sharedfiles/filedetails/changelog/3692202776]Notas de Alteração na página da oficina[/url].
+[h1]Log de Alterações:[/h1]
+Veja as [url=https://steamcommunity.com/sharedfiles/filedetails/changelog/3692202776]Notas de Alteração na página da workshop[/url].
 
 [img]https://raw.githubusercontent.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/main/assets/images/cmf/CMF_Bottom_Banner.png[/img]
 
