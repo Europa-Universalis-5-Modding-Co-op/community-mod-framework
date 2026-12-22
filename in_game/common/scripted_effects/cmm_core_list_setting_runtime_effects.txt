@@ -115,7 +115,7 @@ _cmm_list_prepare_bool_field_value_from_slot_item = {
 # Scope: country
 # Args:
 # - setting (key): Composite setting key `<mod_id>__<setting_id>`.
-# - item (number): Stable item identity ordinal (`1..50`).
+# - item (number): Stable item identity ordinal (`1..100`).
 _cmm_list_prepare_bool_field_value_from_item = {
 	switch = {
 		trigger = var:cmm_list_field_slot_to_apply
@@ -154,7 +154,7 @@ _cmm_list_prepare_numeric_field_value_from_slot_item = {
 # Scope: country
 # Args:
 # - setting (key): Composite setting key `<mod_id>__<setting_id>`.
-# - item (number): Stable item identity ordinal (`1..50`).
+# - item (number): Stable item identity ordinal (`1..100`).
 _cmm_list_prepare_numeric_field_value_from_item = {
 	switch = {
 		trigger = var:cmm_list_field_slot_to_apply
@@ -206,7 +206,7 @@ _cmm_list_prepare_header_field_value_from_slot_item = {
 # Scope: country
 # Args:
 # - setting (key): Composite setting key `<mod_id>__<setting_id>`.
-# - item (number): Stable item identity ordinal (`1..50`).
+# - item (number): Stable item identity ordinal (`1..100`).
 _cmm_list_prepare_header_field_value_from_item = {
 	switch = {
 		trigger = var:cmm_list_field_slot_to_apply
@@ -222,7 +222,7 @@ _cmm_list_prepare_header_field_value_from_item = {
 # Scope: country
 # Args:
 # - setting (key): Composite setting key `<mod_id>__<setting_id>`.
-# - item (number): Stable item identity ordinal (`1..50`).
+# - item (number): Stable item identity ordinal (`1..100`).
 # - slot (number): Field slot index (`1..5`).
 # - vt (variable/global_variable): Variable type token.
 _cmm_list_apply_numeric_field_slot = {
@@ -286,7 +286,7 @@ _cmm_list_apply_numeric_field_slot = {
 # Scope: country
 # Args:
 # - setting (key): Composite setting key `<mod_id>__<setting_id>`.
-# - item (number): Stable item identity ordinal (`1..50`).
+# - item (number): Stable item identity ordinal (`1..100`).
 # - vt (variable/global_variable): Variable type token.
 _cmm_list_apply_numeric_field_at_item = {
 	switch = {
@@ -303,7 +303,7 @@ _cmm_list_apply_numeric_field_at_item = {
 # Scope: country
 # Args:
 # - setting (key): Composite setting key `<mod_id>__<setting_id>`.
-# - item (number): Stable item identity ordinal (`1..50`).
+# - item (number): Stable item identity ordinal (`1..100`).
 # - slot (number): Field slot index (`1..5`).
 # - vt (variable/global_variable): Variable type token.
 _cmm_list_apply_slider_field_slot = {
@@ -364,7 +364,7 @@ _cmm_list_apply_slider_field_slot = {
 # Scope: country
 # Args:
 # - setting (key): Composite setting key `<mod_id>__<setting_id>`.
-# - item (number): Stable item identity ordinal (`1..50`).
+# - item (number): Stable item identity ordinal (`1..100`).
 # - vt (variable/global_variable): Variable type token.
 _cmm_list_apply_slider_field_at_item = {
 	switch = {
@@ -381,7 +381,7 @@ _cmm_list_apply_slider_field_at_item = {
 # Scope: country
 # Args:
 # - setting (key): Composite setting key `<mod_id>__<setting_id>`.
-# - item (number): Stable item identity ordinal (`1..50`).
+# - item (number): Stable item identity ordinal (`1..100`).
 # - slot (number): Field slot index (`1..5`).
 # - vt (variable/global_variable): Variable type token.
 _cmm_list_apply_field_slot_at_item = {
@@ -470,7 +470,7 @@ _cmm_list_apply_field_slot_at_item = {
 # Scope: country
 # Args:
 # - setting (key): Composite setting key `<mod_id>__<setting_id>`.
-# - item (number): Stable item identity ordinal (`1..50`).
+# - item (number): Stable item identity ordinal (`1..100`).
 # - vt (variable/global_variable): Variable type token.
 _cmm_list_apply_field_at_item = {
 	switch = {
@@ -487,7 +487,7 @@ _cmm_list_apply_field_at_item = {
 # Scope: country
 # Args:
 # - setting (key): Composite setting key `<mod_id>__<setting_id>`.
-# - item (number): Stable item identity ordinal (`1..50`).
+# - item (number): Stable item identity ordinal (`1..100`).
 # - vt (variable/global_variable): Variable type token.
 _cmm_list_apply_field_value_to_bool_slots_at_item = {
 	if = {
@@ -515,7 +515,7 @@ _cmm_list_apply_field_value_to_bool_slots_at_item = {
 # Record a button-field press on one item identity for the list's `_on_changed` to read.
 # Scope: country
 # Args:
-# - item (number): Stable item identity ordinal (`1..50`).
+# - item (number): Stable item identity ordinal (`1..100`).
 _cmm_list_record_button_press = {
 	set_variable = { name = cmm_list_button_item value = $item$ }
 
@@ -531,7 +531,7 @@ _cmm_list_record_button_press = {
 # Scope: country
 # Args:
 # - setting (key): Composite setting key `<mod_id>__<setting_id>`.
-# - item (number): Stable item identity ordinal (`1..50`).
+# - item (number): Stable item identity ordinal (`1..100`).
 # - vt (variable/global_variable): Variable type token.
 _cmm_list_dispatch_item_action = {
 	switch = {
@@ -752,6 +752,206 @@ _cmm_list_dispatch_saved_item_action = {
 	else_if = {
 		limit = { scope:cmm_list_current_item = flag:$setting$_i50 }
 		_cmm_list_dispatch_item_action = { setting = $setting$ item = 50 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i51 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 51 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i52 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 52 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i53 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 53 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i54 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 54 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i55 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 55 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i56 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 56 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i57 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 57 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i58 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 58 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i59 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 59 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i60 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 60 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i61 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 61 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i62 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 62 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i63 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 63 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i64 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 64 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i65 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 65 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i66 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 66 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i67 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 67 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i68 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 68 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i69 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 69 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i70 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 70 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i71 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 71 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i72 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 72 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i73 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 73 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i74 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 74 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i75 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 75 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i76 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 76 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i77 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 77 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i78 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 78 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i79 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 79 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i80 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 80 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i81 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 81 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i82 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 82 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i83 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 83 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i84 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 84 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i85 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 85 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i86 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 86 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i87 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 87 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i88 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 88 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i89 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 89 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i90 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 90 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i91 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 91 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i92 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 92 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i93 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 93 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i94 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 94 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i95 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 95 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i96 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 96 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i97 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 97 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i98 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 98 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i99 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 99 vt = $vt$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i100 }
+		_cmm_list_dispatch_item_action = { setting = $setting$ item = 100 vt = $vt$ }
 	}
 }
 
@@ -1035,7 +1235,7 @@ cmm_apply_list_change = {
 }
 
 # Iterate over every item in a list setting and call a user-provided effect for each.
-# The effect receives `$i$` as the resolved item number (1-50) and `$setting$` as the
+# The effect receives `$i$` as the resolved item number (1-100) and `$setting$` as the
 # composite key. A macro param does not resolve inside a quoted variable_map lookup, so
 # build the field key into a local first to read a field value:
 #   set_local_variable = { name = cmm_tmp_fk value = flag:$setting$_i$i$_f1 }
@@ -1259,7 +1459,7 @@ _cmm_build_list_bool_list_item = {
 # Scope: country
 # Args:
 # - setting (key): Composite setting key `<mod_id>__<setting_id>`.
-# - item (number): Stable item identity ordinal (`1..50`).
+# - item (number): Stable item identity ordinal (`1..100`).
 # - position (number): Target display index (`0..item_count-1`).
 cmm_move_list_item = {
 	set_local_variable = { name = cmm_tmp_flag value = flag:$setting$ }
@@ -1591,5 +1791,205 @@ _cmm_resolve_list_item_and_call = {
 	else_if = {
 		limit = { scope:cmm_list_current_item = flag:$setting$_i50 }
 		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 50 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i51 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 51 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i52 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 52 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i53 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 53 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i54 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 54 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i55 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 55 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i56 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 56 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i57 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 57 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i58 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 58 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i59 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 59 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i60 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 60 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i61 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 61 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i62 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 62 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i63 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 63 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i64 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 64 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i65 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 65 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i66 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 66 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i67 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 67 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i68 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 68 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i69 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 69 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i70 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 70 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i71 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 71 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i72 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 72 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i73 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 73 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i74 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 74 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i75 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 75 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i76 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 76 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i77 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 77 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i78 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 78 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i79 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 79 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i80 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 80 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i81 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 81 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i82 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 82 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i83 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 83 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i84 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 84 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i85 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 85 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i86 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 86 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i87 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 87 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i88 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 88 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i89 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 89 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i90 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 90 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i91 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 91 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i92 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 92 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i93 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 93 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i94 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 94 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i95 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 95 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i96 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 96 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i97 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 97 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i98 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 98 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i99 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 99 effect = $effect$ }
+	}
+	else_if = {
+		limit = { scope:cmm_list_current_item = flag:$setting$_i100 }
+		_cmm_save_list_item_value_and_call = { setting = $setting$ item = 100 effect = $effect$ }
 	}
 }
