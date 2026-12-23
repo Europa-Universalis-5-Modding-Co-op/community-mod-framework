@@ -153,6 +153,56 @@ _cmm_initialize_list_setting_item_metadata = {
 	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 47 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 48 } }
 	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 48 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 49 } }
 	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 49 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 50 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 50 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 51 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 51 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 52 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 52 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 53 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 53 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 54 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 54 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 55 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 55 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 56 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 56 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 57 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 57 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 58 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 58 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 59 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 59 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 60 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 60 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 61 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 61 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 62 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 62 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 63 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 63 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 64 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 64 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 65 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 65 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 66 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 66 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 67 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 67 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 68 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 68 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 69 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 69 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 70 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 70 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 71 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 71 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 72 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 72 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 73 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 73 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 74 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 74 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 75 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 75 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 76 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 76 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 77 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 77 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 78 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 78 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 79 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 79 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 80 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 80 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 81 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 81 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 82 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 82 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 83 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 83 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 84 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 84 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 85 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 85 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 86 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 86 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 87 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 87 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 88 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 88 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 89 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 89 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 90 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 90 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 91 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 91 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 92 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 92 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 93 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 93 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 94 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 94 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 95 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 95 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 96 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 96 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 97 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 97 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 98 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 98 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 99 } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 99 } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 100 } }
 }
 
 # Build the initial ordered identity list for one setting.
@@ -211,6 +261,56 @@ _cmm_initialize_list_setting_item_list = {
 	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 47 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 48 vt = $vt$ } }
 	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 48 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 49 vt = $vt$ } }
 	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 49 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 50 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 50 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 51 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 51 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 52 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 52 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 53 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 53 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 54 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 54 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 55 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 55 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 56 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 56 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 57 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 57 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 58 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 58 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 59 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 59 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 60 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 60 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 61 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 61 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 62 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 62 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 63 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 63 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 64 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 64 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 65 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 65 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 66 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 66 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 67 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 67 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 68 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 68 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 69 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 69 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 70 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 70 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 71 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 71 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 72 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 72 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 73 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 73 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 74 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 74 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 75 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 75 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 76 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 76 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 77 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 77 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 78 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 78 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 79 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 79 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 80 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 80 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 81 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 81 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 82 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 82 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 83 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 83 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 84 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 84 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 85 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 85 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 86 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 86 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 87 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 87 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 88 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 88 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 89 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 89 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 90 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 90 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 91 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 91 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 92 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 92 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 93 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 93 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 94 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 94 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 95 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 95 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 96 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 96 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 97 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 97 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 98 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 98 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 99 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 99 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 100 vt = $vt$ } }
 }
 
 # Append any list identity that the registered count includes but the persisted
@@ -269,6 +369,56 @@ _cmm_reconcile_list_setting_item_growth = {
 	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 47 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i48 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 48 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 48 vt = $vt$ } }
 	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 48 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i49 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 49 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 49 vt = $vt$ } }
 	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 49 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i50 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 50 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 50 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 50 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i51 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 51 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 51 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 51 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i52 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 52 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 52 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 52 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i53 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 53 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 53 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 53 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i54 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 54 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 54 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 54 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i55 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 55 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 55 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 55 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i56 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 56 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 56 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 56 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i57 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 57 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 57 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 57 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i58 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 58 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 58 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 58 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i59 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 59 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 59 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 59 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i60 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 60 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 60 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 60 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i61 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 61 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 61 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 61 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i62 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 62 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 62 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 62 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i63 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 63 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 63 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 63 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i64 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 64 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 64 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 64 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i65 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 65 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 65 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 65 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i66 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 66 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 66 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 66 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i67 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 67 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 67 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 67 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i68 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 68 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 68 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 68 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i69 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 69 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 69 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 69 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i70 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 70 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 70 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 70 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i71 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 71 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 71 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 71 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i72 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 72 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 72 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 72 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i73 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 73 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 73 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 73 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i74 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 74 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 74 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 74 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i75 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 75 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 75 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 75 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i76 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 76 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 76 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 76 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i77 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 77 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 77 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 77 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i78 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 78 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 78 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 78 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i79 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 79 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 79 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 79 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i80 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 80 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 80 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 80 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i81 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 81 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 81 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 81 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i82 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 82 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 82 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 82 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i83 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 83 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 83 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 83 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i84 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 84 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 84 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 84 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i85 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 85 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 85 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 85 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i86 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 86 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 86 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 86 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i87 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 87 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 87 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 87 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i88 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 88 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 88 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 88 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i89 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 89 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 89 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 89 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i90 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 90 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 90 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 90 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i91 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 91 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 91 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 91 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i92 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 92 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 92 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 92 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i93 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 93 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 93 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 93 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i94 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 94 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 94 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 94 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i95 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 95 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 95 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 95 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i96 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 96 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 96 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 96 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i97 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 97 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 97 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 97 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i98 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 98 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 98 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 98 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i99 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 99 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 99 vt = $vt$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 99 NOT = { is_target_in_$vt$_list = { name = cmm_list_items_$mod_id$__$setting_id$ target = flag:$mod_id$__$setting_id$_i100 } } } _cmm_initialize_list_item_metadata = { mod_id = $mod_id$ setting_id = $setting_id$ item = 100 } _cmm_add_list_item_identity = { mod_id = $mod_id$ setting_id = $setting_id$ item = 100 vt = $vt$ } }
 }
 
 # Initialize one ordered list bool field value for one stable item identity.
@@ -278,7 +428,7 @@ _cmm_reconcile_list_setting_item_growth = {
 # - setting_id (key): Owner setting id.
 # - field_id (key): Field id unique within the list setting.
 # - slot (number): Field slot index (`1..5`).
-# - item (number): Stable item identity ordinal (`1..50`).
+# - item (number): Stable item identity ordinal (`1..100`).
 # - default_value (1/0): Field-wide default checkbox state for new saves.
 # - vt (variable/global_variable): Variable type for map commands.
 # - is_global (1/0): `1` for global variable storage, `0` for country variable storage.
@@ -409,6 +559,56 @@ _cmm_initialize_list_bool_field_slot = {
 	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 47 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 48 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
 	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 48 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 49 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
 	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 49 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 50 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 50 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 51 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 51 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 52 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 52 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 53 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 53 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 54 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 54 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 55 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 55 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 56 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 56 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 57 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 57 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 58 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 58 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 59 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 59 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 60 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 60 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 61 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 61 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 62 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 62 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 63 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 63 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 64 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 64 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 65 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 65 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 66 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 66 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 67 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 67 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 68 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 68 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 69 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 69 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 70 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 70 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 71 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 71 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 72 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 72 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 73 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 73 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 74 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 74 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 75 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 75 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 76 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 76 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 77 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 77 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 78 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 78 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 79 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 79 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 80 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 80 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 81 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 81 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 82 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 82 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 83 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 83 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 84 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 84 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 85 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 85 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 86 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 86 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 87 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 87 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 88 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 88 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 89 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 89 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 90 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 90 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 91 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 91 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 92 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 92 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 93 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 93 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 94 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 94 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 95 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 95 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 96 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 96 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 97 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 97 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 98 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 98 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 99 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 99 } _cmm_initialize_list_bool_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 100 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
 }
 
 # Initialize one ordered list dropdown field value for one stable item identity.
@@ -418,7 +618,7 @@ _cmm_initialize_list_bool_field_slot = {
 # - setting_id (key): Owner setting id.
 # - field_id (key): Field id unique within the list setting.
 # - slot (number): Field slot index (`1..5`).
-# - item (number): Stable item identity ordinal (`1..50`).
+# - item (number): Stable item identity ordinal (`1..100`).
 # - default_index (number): Default selected option ordinal for new saves.
 # - vt (variable/global_variable): Variable type for map commands.
 # - is_global (1/0): `1` for global variable storage, `0` for country variable storage.
@@ -571,6 +771,56 @@ _cmm_initialize_list_dropdown_field_slot = {
 	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 47 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 48 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
 	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 48 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 49 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
 	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 49 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 50 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 50 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 51 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 51 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 52 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 52 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 53 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 53 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 54 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 54 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 55 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 55 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 56 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 56 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 57 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 57 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 58 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 58 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 59 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 59 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 60 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 60 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 61 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 61 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 62 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 62 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 63 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 63 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 64 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 64 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 65 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 65 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 66 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 66 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 67 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 67 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 68 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 68 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 69 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 69 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 70 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 70 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 71 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 71 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 72 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 72 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 73 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 73 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 74 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 74 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 75 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 75 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 76 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 76 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 77 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 77 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 78 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 78 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 79 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 79 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 80 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 80 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 81 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 81 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 82 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 82 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 83 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 83 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 84 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 84 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 85 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 85 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 86 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 86 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 87 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 87 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 88 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 88 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 89 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 89 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 90 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 90 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 91 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 91 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 92 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 92 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 93 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 93 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 94 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 94 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 95 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 95 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 96 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 96 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 97 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 97 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 98 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 98 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 99 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 99 } _cmm_initialize_list_dropdown_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 100 default_index = $default_index$ vt = $vt$ is_global = $is_global$ } }
 }
 
 # Initialize one ordered list numeric field value for one stable item identity and clamp it to field bounds.
@@ -580,7 +830,7 @@ _cmm_initialize_list_dropdown_field_slot = {
 # - setting_id (key): Owner setting id.
 # - field_id (key): Field id unique within the list setting.
 # - slot (number): Field slot index (`1..5`).
-# - item (number): Stable item identity ordinal (`1..50`).
+# - item (number): Stable item identity ordinal (`1..100`).
 # - default_value (number): Default numeric value for new saves.
 # - vt (variable/global_variable): Variable type for map commands.
 # - is_global (1/0): `1` for global variable storage, `0` for country variable storage.
@@ -726,6 +976,56 @@ _cmm_initialize_list_numeric_field_slot = {
 	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 47 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 48 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
 	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 48 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 49 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
 	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 49 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 50 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 50 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 51 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 51 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 52 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 52 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 53 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 53 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 54 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 54 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 55 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 55 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 56 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 56 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 57 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 57 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 58 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 58 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 59 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 59 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 60 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 60 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 61 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 61 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 62 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 62 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 63 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 63 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 64 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 64 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 65 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 65 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 66 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 66 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 67 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 67 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 68 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 68 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 69 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 69 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 70 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 70 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 71 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 71 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 72 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 72 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 73 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 73 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 74 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 74 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 75 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 75 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 76 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 76 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 77 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 77 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 78 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 78 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 79 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 79 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 80 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 80 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 81 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 81 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 82 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 82 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 83 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 83 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 84 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 84 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 85 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 85 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 86 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 86 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 87 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 87 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 88 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 88 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 89 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 89 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 90 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 90 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 91 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 91 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 92 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 92 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 93 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 93 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 94 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 94 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 95 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 95 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 96 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 96 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 97 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 97 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 98 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 98 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 99 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 99 } _cmm_initialize_list_numeric_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 100 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
 }
 
 # Initialize one ordered list slider field value for one stable item identity and clamp it to field bounds.
@@ -735,7 +1035,7 @@ _cmm_initialize_list_numeric_field_slot = {
 # - setting_id (key): Owner setting id.
 # - field_id (key): Field id unique within the list setting.
 # - slot (number): Field slot index (`1..5`).
-# - item (number): Stable item identity ordinal (`1..50`).
+# - item (number): Stable item identity ordinal (`1..100`).
 # - default_value (number): Default slider value for new saves.
 # - vt (variable/global_variable): Variable type for map commands.
 # - is_global (1/0): `1` for global variable storage, `0` for country variable storage.
@@ -895,6 +1195,56 @@ _cmm_initialize_list_slider_field_slot = {
 	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 47 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 48 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
 	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 48 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 49 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
 	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 49 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 50 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 50 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 51 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 51 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 52 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 52 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 53 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 53 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 54 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 54 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 55 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 55 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 56 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 56 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 57 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 57 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 58 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 58 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 59 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 59 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 60 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 60 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 61 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 61 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 62 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 62 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 63 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 63 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 64 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 64 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 65 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 65 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 66 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 66 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 67 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 67 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 68 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 68 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 69 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 69 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 70 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 70 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 71 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 71 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 72 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 72 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 73 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 73 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 74 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 74 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 75 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 75 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 76 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 76 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 77 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 77 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 78 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 78 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 79 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 79 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 80 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 80 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 81 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 81 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 82 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 82 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 83 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 83 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 84 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 84 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 85 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 85 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 86 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 86 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 87 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 87 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 88 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 88 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 89 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 89 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 90 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 90 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 91 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 91 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 92 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 92 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 93 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 93 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 94 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 94 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 95 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 95 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 96 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 96 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 97 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 97 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 98 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 98 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 99 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 99 } _cmm_initialize_list_slider_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ field_id = $field_id$ slot = $slot$ item = 100 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
 }
 
 # Initialize one ordered list data field value for one stable item identity.
@@ -903,7 +1253,7 @@ _cmm_initialize_list_slider_field_slot = {
 # - mod_id (key): Owner mod id.
 # - setting_id (key): Owner setting id.
 # - slot (number): Field slot index (`1..5`).
-# - item (number): Stable item identity ordinal (`1..50`).
+# - item (number): Stable item identity ordinal (`1..100`).
 # - default_value (number): Default display value for new saves.
 # - vt (variable/global_variable): Variable type for map commands.
 # - is_global (1/0): `1` for global variable storage, `0` for country variable storage.
@@ -995,6 +1345,56 @@ _cmm_initialize_list_data_field_slot = {
 	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 47 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 48 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
 	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 48 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 49 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
 	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 49 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 50 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 50 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 51 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 51 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 52 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 52 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 53 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 53 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 54 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 54 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 55 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 55 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 56 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 56 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 57 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 57 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 58 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 58 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 59 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 59 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 60 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 60 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 61 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 61 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 62 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 62 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 63 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 63 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 64 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 64 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 65 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 65 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 66 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 66 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 67 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 67 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 68 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 68 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 69 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 69 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 70 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 70 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 71 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 71 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 72 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 72 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 73 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 73 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 74 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 74 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 75 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 75 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 76 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 76 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 77 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 77 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 78 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 78 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 79 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 79 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 80 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 80 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 81 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 81 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 82 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 82 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 83 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 83 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 84 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 84 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 85 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 85 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 86 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 86 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 87 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 87 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 88 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 88 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 89 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 89 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 90 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 90 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 91 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 91 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 92 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 92 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 93 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 93 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 94 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 94 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 95 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 95 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 96 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 96 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 97 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 97 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 98 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 98 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 99 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
+	if = { limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 99 } _cmm_initialize_list_data_field_item = { mod_id = $mod_id$ setting_id = $setting_id$ slot = $slot$ item = 100 default_value = $default_value$ vt = $vt$ is_global = $is_global$ } }
 }
 
 # Initialize one list button field slot's metadata. Buttons store no per-item
@@ -1120,6 +1520,56 @@ _cmm_suppress_list_setting_warnings = {
 		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i48 }
 		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i49 }
 		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i50 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i51 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i52 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i53 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i54 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i55 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i56 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i57 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i58 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i59 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i60 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i61 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i62 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i63 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i64 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i65 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i66 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i67 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i68 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i69 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i70 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i71 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i72 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i73 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i74 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i75 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i76 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i77 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i78 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i79 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i80 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i81 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i82 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i83 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i84 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i85 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i86 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i87 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i88 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i89 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i90 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i91 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i92 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i93 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i94 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i95 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i96 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i97 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i98 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i99 }
+		cmf_suppress = { v = cmm_list_item_owner_setting_$mod_id$__$setting_id$_i100 }
 		cmf_suppress = { v = $mod_id$__$setting_id$_i1_name }
 		cmf_suppress = { v = $mod_id$__$setting_id$_i2_name }
 		cmf_suppress = { v = $mod_id$__$setting_id$_i3_name }
@@ -1170,6 +1620,56 @@ _cmm_suppress_list_setting_warnings = {
 		cmf_suppress = { v = $mod_id$__$setting_id$_i48_name }
 		cmf_suppress = { v = $mod_id$__$setting_id$_i49_name }
 		cmf_suppress = { v = $mod_id$__$setting_id$_i50_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i51_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i52_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i53_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i54_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i55_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i56_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i57_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i58_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i59_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i60_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i61_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i62_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i63_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i64_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i65_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i66_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i67_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i68_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i69_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i70_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i71_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i72_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i73_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i74_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i75_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i76_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i77_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i78_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i79_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i80_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i81_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i82_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i83_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i84_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i85_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i86_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i87_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i88_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i89_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i90_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i91_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i92_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i93_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i94_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i95_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i96_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i97_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i98_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i99_name }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i100_name }
 		cmf_suppress = { v = $mod_id$__$setting_id$_i1_desc }
 		cmf_suppress = { v = $mod_id$__$setting_id$_i2_desc }
 		cmf_suppress = { v = $mod_id$__$setting_id$_i3_desc }
@@ -1220,6 +1720,56 @@ _cmm_suppress_list_setting_warnings = {
 		cmf_suppress = { v = $mod_id$__$setting_id$_i48_desc }
 		cmf_suppress = { v = $mod_id$__$setting_id$_i49_desc }
 		cmf_suppress = { v = $mod_id$__$setting_id$_i50_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i51_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i52_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i53_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i54_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i55_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i56_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i57_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i58_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i59_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i60_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i61_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i62_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i63_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i64_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i65_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i66_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i67_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i68_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i69_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i70_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i71_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i72_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i73_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i74_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i75_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i76_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i77_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i78_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i79_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i80_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i81_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i82_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i83_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i84_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i85_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i86_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i87_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i88_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i89_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i90_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i91_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i92_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i93_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i94_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i95_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i96_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i97_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i98_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i99_desc }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i100_desc }
 		cmf_suppress = { v = $mod_id$__$setting_id$_item_column_name }
 		cmf_suppress = { v = cmm_list_add_counter_$mod_id$__$setting_id$ }
 		cmf_suppress = { v = $mod_id$__$setting_id$_i1_value }
@@ -1272,6 +1822,56 @@ _cmm_suppress_list_setting_warnings = {
 		cmf_suppress = { v = $mod_id$__$setting_id$_i48_value }
 		cmf_suppress = { v = $mod_id$__$setting_id$_i49_value }
 		cmf_suppress = { v = $mod_id$__$setting_id$_i50_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i51_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i52_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i53_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i54_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i55_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i56_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i57_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i58_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i59_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i60_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i61_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i62_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i63_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i64_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i65_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i66_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i67_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i68_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i69_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i70_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i71_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i72_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i73_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i74_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i75_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i76_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i77_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i78_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i79_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i80_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i81_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i82_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i83_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i84_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i85_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i86_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i87_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i88_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i89_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i90_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i91_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i92_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i93_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i94_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i95_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i96_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i97_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i98_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i99_value }
+		cmf_suppress = { v = $mod_id$__$setting_id$_i100_value }
 		cmf_suppress = { v = cmm_list_field_1_dropdown_last_index_$mod_id$__$setting_id$ }
 		cmf_suppress = { v = cmm_list_field_2_dropdown_last_index_$mod_id$__$setting_id$ }
 		cmf_suppress = { v = cmm_list_field_3_dropdown_last_index_$mod_id$__$setting_id$ }

@@ -4,7 +4,7 @@
 # - mod_id (key): Owner mod id.
 # - setting_id (key): Setting id unique within mod.
 # - tab_id (key): Owner tab id within mod.
-# - item_count (number): Number of list items (`1..50`).
+# - item_count (number): Number of list items (`1..100`).
 # - is_ordered (1/0): `1` shows row move controls, `0` hides them.
 cmm_register_settings_list = {
 	_cmm_register_list_setting_internal = {
@@ -24,7 +24,7 @@ cmm_register_settings_list = {
 # - mod_id (key): Owner mod id.
 # - setting_id (key): Setting id unique within mod.
 # - tab_id (key): Owner tab id within mod.
-# - item_count (number): Number of list items (`1..50`).
+# - item_count (number): Number of list items (`1..100`).
 # - is_ordered (1/0): `1` shows row move controls, `0` hides them.
 cmm_register_global_settings_list = {
 	_cmm_register_list_setting_internal = {
@@ -44,7 +44,7 @@ cmm_register_global_settings_list = {
 # - mod_id (key): Owner mod id.
 # - setting_id (key): Setting id unique within mod.
 # - tab_id (key): Owner tab id within mod.
-# - item_count (number): Number of list items (`1..50`).
+# - item_count (number): Number of list items (`1..100`).
 # - is_ordered (1/0): `1` shows row move controls, `0` hides them.
 # - is_global (1/0): `1` for global variable storage, `0` for country variable storage.
 # - vt (variable/global_variable): Variable type token for macro composition.
@@ -68,8 +68,8 @@ _cmm_register_list_setting_internal = {
 	}
 
 	if = {
-		limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 50 }
-		set_variable = { name = cmm_setting_list_count_$mod_id$__$setting_id$ value = 50 }
+		limit = { var:cmm_setting_list_count_$mod_id$__$setting_id$ > 100 }
+		set_variable = { name = cmm_setting_list_count_$mod_id$__$setting_id$ value = 100 }
 	}
 
 	set_variable = {
@@ -1043,7 +1043,7 @@ _cmm_add_settings_list_item_internal = {
 		limit = {
 			AND = {
 				NOT = { has_variable = cmm_list_initialized_$mod_id$__$setting_id$ }
-				var:cmm_list_add_counter_$mod_id$__$setting_id$ < 50
+				var:cmm_list_add_counter_$mod_id$__$setting_id$ < 100
 			}
 		}
 		change_variable = { name = cmm_list_add_counter_$mod_id$__$setting_id$ add = 1 }
@@ -1099,6 +1099,56 @@ _cmm_add_settings_list_item_internal = {
 			48 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 48 name_flag = $name$ value = $value$ vt = $vt$ } }
 			49 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 49 name_flag = $name$ value = $value$ vt = $vt$ } }
 			50 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 50 name_flag = $name$ value = $value$ vt = $vt$ } }
+			51 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 51 name_flag = $name$ value = $value$ vt = $vt$ } }
+			52 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 52 name_flag = $name$ value = $value$ vt = $vt$ } }
+			53 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 53 name_flag = $name$ value = $value$ vt = $vt$ } }
+			54 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 54 name_flag = $name$ value = $value$ vt = $vt$ } }
+			55 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 55 name_flag = $name$ value = $value$ vt = $vt$ } }
+			56 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 56 name_flag = $name$ value = $value$ vt = $vt$ } }
+			57 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 57 name_flag = $name$ value = $value$ vt = $vt$ } }
+			58 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 58 name_flag = $name$ value = $value$ vt = $vt$ } }
+			59 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 59 name_flag = $name$ value = $value$ vt = $vt$ } }
+			60 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 60 name_flag = $name$ value = $value$ vt = $vt$ } }
+			61 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 61 name_flag = $name$ value = $value$ vt = $vt$ } }
+			62 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 62 name_flag = $name$ value = $value$ vt = $vt$ } }
+			63 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 63 name_flag = $name$ value = $value$ vt = $vt$ } }
+			64 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 64 name_flag = $name$ value = $value$ vt = $vt$ } }
+			65 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 65 name_flag = $name$ value = $value$ vt = $vt$ } }
+			66 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 66 name_flag = $name$ value = $value$ vt = $vt$ } }
+			67 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 67 name_flag = $name$ value = $value$ vt = $vt$ } }
+			68 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 68 name_flag = $name$ value = $value$ vt = $vt$ } }
+			69 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 69 name_flag = $name$ value = $value$ vt = $vt$ } }
+			70 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 70 name_flag = $name$ value = $value$ vt = $vt$ } }
+			71 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 71 name_flag = $name$ value = $value$ vt = $vt$ } }
+			72 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 72 name_flag = $name$ value = $value$ vt = $vt$ } }
+			73 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 73 name_flag = $name$ value = $value$ vt = $vt$ } }
+			74 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 74 name_flag = $name$ value = $value$ vt = $vt$ } }
+			75 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 75 name_flag = $name$ value = $value$ vt = $vt$ } }
+			76 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 76 name_flag = $name$ value = $value$ vt = $vt$ } }
+			77 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 77 name_flag = $name$ value = $value$ vt = $vt$ } }
+			78 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 78 name_flag = $name$ value = $value$ vt = $vt$ } }
+			79 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 79 name_flag = $name$ value = $value$ vt = $vt$ } }
+			80 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 80 name_flag = $name$ value = $value$ vt = $vt$ } }
+			81 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 81 name_flag = $name$ value = $value$ vt = $vt$ } }
+			82 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 82 name_flag = $name$ value = $value$ vt = $vt$ } }
+			83 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 83 name_flag = $name$ value = $value$ vt = $vt$ } }
+			84 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 84 name_flag = $name$ value = $value$ vt = $vt$ } }
+			85 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 85 name_flag = $name$ value = $value$ vt = $vt$ } }
+			86 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 86 name_flag = $name$ value = $value$ vt = $vt$ } }
+			87 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 87 name_flag = $name$ value = $value$ vt = $vt$ } }
+			88 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 88 name_flag = $name$ value = $value$ vt = $vt$ } }
+			89 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 89 name_flag = $name$ value = $value$ vt = $vt$ } }
+			90 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 90 name_flag = $name$ value = $value$ vt = $vt$ } }
+			91 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 91 name_flag = $name$ value = $value$ vt = $vt$ } }
+			92 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 92 name_flag = $name$ value = $value$ vt = $vt$ } }
+			93 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 93 name_flag = $name$ value = $value$ vt = $vt$ } }
+			94 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 94 name_flag = $name$ value = $value$ vt = $vt$ } }
+			95 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 95 name_flag = $name$ value = $value$ vt = $vt$ } }
+			96 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 96 name_flag = $name$ value = $value$ vt = $vt$ } }
+			97 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 97 name_flag = $name$ value = $value$ vt = $vt$ } }
+			98 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 98 name_flag = $name$ value = $value$ vt = $vt$ } }
+			99 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 99 name_flag = $name$ value = $value$ vt = $vt$ } }
+			100 = { _cmm_add_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 100 name_flag = $name$ value = $value$ vt = $vt$ } }
 		}
 	}
 }
@@ -1108,7 +1158,7 @@ _cmm_add_settings_list_item_internal = {
 # when iterating with cmm_for_each_list_item.
 # The item's display name uses the default `<mod_id>__<setting_id>_item_<N>_name` localization key;
 # supply `name` to override with a different localization key.
-# Skipped silently if the list is already initialized (idempotency) or at capacity (50 items).
+# Skipped silently if the list is already initialized (idempotency) or at capacity (100 items).
 # Scope: country
 # Args:
 # - mod_id (key): Owner mod id.
@@ -1124,7 +1174,7 @@ cmm_add_settings_list_item = {
 # when iterating with cmm_for_each_list_item.
 # The item's display name uses the default `<mod_id>__<setting_id>_item_<N>_name` localization key;
 # supply `name` to override with a different localization key.
-# Skipped silently if the list is already initialized (idempotency) or at capacity (50 items).
+# Skipped silently if the list is already initialized (idempotency) or at capacity (100 items).
 # Scope: country
 # Args:
 # - mod_id (key): Owner mod id.
@@ -1144,7 +1194,7 @@ _cmm_add_staged_settings_list_item_internal = {
 		limit = {
 			AND = {
 				NOT = { has_variable = cmm_list_initialized_$mod_id$__$setting_id$ }
-				var:cmm_list_add_counter_$mod_id$__$setting_id$ < 50
+				var:cmm_list_add_counter_$mod_id$__$setting_id$ < 100
 			}
 		}
 		change_variable = { name = cmm_list_add_counter_$mod_id$__$setting_id$ add = 1 }
@@ -1200,6 +1250,56 @@ _cmm_add_staged_settings_list_item_internal = {
 			48 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 48 vt = $vt$ } }
 			49 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 49 vt = $vt$ } }
 			50 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 50 vt = $vt$ } }
+			51 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 51 vt = $vt$ } }
+			52 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 52 vt = $vt$ } }
+			53 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 53 vt = $vt$ } }
+			54 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 54 vt = $vt$ } }
+			55 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 55 vt = $vt$ } }
+			56 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 56 vt = $vt$ } }
+			57 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 57 vt = $vt$ } }
+			58 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 58 vt = $vt$ } }
+			59 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 59 vt = $vt$ } }
+			60 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 60 vt = $vt$ } }
+			61 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 61 vt = $vt$ } }
+			62 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 62 vt = $vt$ } }
+			63 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 63 vt = $vt$ } }
+			64 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 64 vt = $vt$ } }
+			65 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 65 vt = $vt$ } }
+			66 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 66 vt = $vt$ } }
+			67 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 67 vt = $vt$ } }
+			68 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 68 vt = $vt$ } }
+			69 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 69 vt = $vt$ } }
+			70 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 70 vt = $vt$ } }
+			71 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 71 vt = $vt$ } }
+			72 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 72 vt = $vt$ } }
+			73 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 73 vt = $vt$ } }
+			74 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 74 vt = $vt$ } }
+			75 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 75 vt = $vt$ } }
+			76 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 76 vt = $vt$ } }
+			77 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 77 vt = $vt$ } }
+			78 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 78 vt = $vt$ } }
+			79 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 79 vt = $vt$ } }
+			80 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 80 vt = $vt$ } }
+			81 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 81 vt = $vt$ } }
+			82 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 82 vt = $vt$ } }
+			83 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 83 vt = $vt$ } }
+			84 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 84 vt = $vt$ } }
+			85 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 85 vt = $vt$ } }
+			86 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 86 vt = $vt$ } }
+			87 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 87 vt = $vt$ } }
+			88 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 88 vt = $vt$ } }
+			89 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 89 vt = $vt$ } }
+			90 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 90 vt = $vt$ } }
+			91 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 91 vt = $vt$ } }
+			92 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 92 vt = $vt$ } }
+			93 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 93 vt = $vt$ } }
+			94 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 94 vt = $vt$ } }
+			95 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 95 vt = $vt$ } }
+			96 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 96 vt = $vt$ } }
+			97 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 97 vt = $vt$ } }
+			98 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 98 vt = $vt$ } }
+			99 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 99 vt = $vt$ } }
+			100 = { _cmm_add_staged_list_item_at_index = { mod_id = $mod_id$ setting_id = $setting_id$ item = 100 vt = $vt$ } }
 		}
 	}
 }
@@ -1292,7 +1392,7 @@ _cmm_register_settings_list_from_list_internal = {
 # - setting_id (key): Setting id unique within mod.
 # - tab_id (key): Owner tab id within mod.
 # - is_ordered (1/0): `1` shows row move controls, `0` hides them.
-# - list (key): Name of the country variable list to iterate (max 50 entries used).
+# - list (key): Name of the country variable list to iterate (max 100 entries used).
 cmm_register_settings_list_from_list = {
 	_cmm_register_settings_list_from_list_internal = {
 		mod_id = $mod_id$ setting_id = $setting_id$ tab_id = $tab_id$
@@ -1313,7 +1413,7 @@ cmm_register_settings_list_from_list = {
 # - setting_id (key): Setting id unique within mod.
 # - tab_id (key): Owner tab id within mod.
 # - is_ordered (1/0): `1` shows row move controls, `0` hides them.
-# - list (key): Name of the global variable list to iterate (max 50 entries used).
+# - list (key): Name of the global variable list to iterate (max 100 entries used).
 cmm_register_global_settings_list_from_list = {
 	_cmm_register_settings_list_from_list_internal = {
 		mod_id = $mod_id$ setting_id = $setting_id$ tab_id = $tab_id$

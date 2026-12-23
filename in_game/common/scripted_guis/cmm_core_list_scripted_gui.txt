@@ -118,6 +118,106 @@ CMM_MarkListPosition_48 = { effect = { set_variable = { name = cmm_list_position
 
 CMM_MarkListPosition_49 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 49 } } }
 
+CMM_MarkListPosition_50 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 50 } } }
+
+CMM_MarkListPosition_51 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 51 } } }
+
+CMM_MarkListPosition_52 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 52 } } }
+
+CMM_MarkListPosition_53 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 53 } } }
+
+CMM_MarkListPosition_54 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 54 } } }
+
+CMM_MarkListPosition_55 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 55 } } }
+
+CMM_MarkListPosition_56 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 56 } } }
+
+CMM_MarkListPosition_57 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 57 } } }
+
+CMM_MarkListPosition_58 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 58 } } }
+
+CMM_MarkListPosition_59 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 59 } } }
+
+CMM_MarkListPosition_60 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 60 } } }
+
+CMM_MarkListPosition_61 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 61 } } }
+
+CMM_MarkListPosition_62 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 62 } } }
+
+CMM_MarkListPosition_63 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 63 } } }
+
+CMM_MarkListPosition_64 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 64 } } }
+
+CMM_MarkListPosition_65 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 65 } } }
+
+CMM_MarkListPosition_66 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 66 } } }
+
+CMM_MarkListPosition_67 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 67 } } }
+
+CMM_MarkListPosition_68 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 68 } } }
+
+CMM_MarkListPosition_69 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 69 } } }
+
+CMM_MarkListPosition_70 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 70 } } }
+
+CMM_MarkListPosition_71 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 71 } } }
+
+CMM_MarkListPosition_72 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 72 } } }
+
+CMM_MarkListPosition_73 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 73 } } }
+
+CMM_MarkListPosition_74 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 74 } } }
+
+CMM_MarkListPosition_75 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 75 } } }
+
+CMM_MarkListPosition_76 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 76 } } }
+
+CMM_MarkListPosition_77 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 77 } } }
+
+CMM_MarkListPosition_78 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 78 } } }
+
+CMM_MarkListPosition_79 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 79 } } }
+
+CMM_MarkListPosition_80 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 80 } } }
+
+CMM_MarkListPosition_81 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 81 } } }
+
+CMM_MarkListPosition_82 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 82 } } }
+
+CMM_MarkListPosition_83 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 83 } } }
+
+CMM_MarkListPosition_84 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 84 } } }
+
+CMM_MarkListPosition_85 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 85 } } }
+
+CMM_MarkListPosition_86 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 86 } } }
+
+CMM_MarkListPosition_87 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 87 } } }
+
+CMM_MarkListPosition_88 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 88 } } }
+
+CMM_MarkListPosition_89 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 89 } } }
+
+CMM_MarkListPosition_90 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 90 } } }
+
+CMM_MarkListPosition_91 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 91 } } }
+
+CMM_MarkListPosition_92 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 92 } } }
+
+CMM_MarkListPosition_93 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 93 } } }
+
+CMM_MarkListPosition_94 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 94 } } }
+
+CMM_MarkListPosition_95 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 95 } } }
+
+CMM_MarkListPosition_96 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 96 } } }
+
+CMM_MarkListPosition_97 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 97 } } }
+
+CMM_MarkListPosition_98 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 98 } } }
+
+CMM_MarkListPosition_99 = { effect = { set_variable = { name = cmm_list_position_to_apply value = 99 } } }
+
 # Mark the next ordered list interaction as move-up.
 # Scope: country
 CMM_MarkListMoveUp = {

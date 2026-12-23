@@ -151,7 +151,7 @@ _cmm_register_menu_settings_late = {
 # Scope: country
 # Args:
 # - setting (key): Composite setting key (cmf_core__action_bar_buttons).
-# - i (number): Item ordinal (1-50).
+# - i (number): Item ordinal (1-100).
 _cmm_sync_action_bar_button_active_from_list = {
 	if = {
 		limit = {
@@ -181,7 +181,7 @@ _cmm_sync_action_bar_button_active_from_list = {
 # Scope: country
 # Args:
 # - setting (key): Composite setting key (cmf_core__action_bar_buttons).
-# - i (number): Item ordinal (1-50).
+# - i (number): Item ordinal (1-100).
 _cmm_sync_action_bar_active_from_field = {
 	if = {
 		limit = {
@@ -226,7 +226,7 @@ _cmm_sync_action_bar_active_from_field = {
 # Scope: country
 # Args:
 # - setting (key): Composite setting key (cmf_core__action_bar_buttons).
-# - i (number): Item ordinal (1-50).
+# - i (number): Item ordinal (1-100).
 _cmm_sync_action_bar_button_name_from_element = {
 	if = {
 		limit = { NOT = { $i$ = 1 } }
