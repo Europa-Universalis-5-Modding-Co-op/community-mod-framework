@@ -3,41 +3,41 @@
 ===WORKSHOP_DESCRIPTION===
 [i]You are on the DeepL-Generated Japanese Page. [url=https://steamcommunity.com/sharedfiles/filedetails/?id=$item-id$&l=english]Click here for the Native English Page.[/url][/i]
 
-[b]Community Mod Framework (CMF)[/b]は、Mod作者に新機能作成のためのツールを提供しつつ、Mod間の相互運用性を向上させることを目的としたユーティリティModです。
+[b]Community Mod Framework (CMF)[/b] は、Mod製作者に新機能作成のためのツールを提供しつつ、Mod間の相互運用性を向上させることを目的としたユーティリティModです。
 
 [img]https://raw.githubusercontent.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/main/assets/images/cmf/CMF_Banner.png[/img]
 
-[b]CMFはModの読み込み順において、必ず最初に読み込まれるようにしてください。[/b]
+[b]CMFはModのロード順の最初に読み込まれる必要があります。[/b]
 
-質問がある場合は、EU5 Mod Coop Discordまでお気軽にお問い合わせください: https://discord.gg/aqAAcCZsY7
+ご質問がある場合は、EU5 Mod Coop Discord（https://discord.gg/aqAAcCZsY7）までお気軽にお問い合わせください。
 
-[h1]特徴[/h1]
+[h1]機能[/h1]
 [list]
- [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/Community-Mod-Menu]Community Mod Menu (CMM):[/url][/b] ゲーム内で共有されるModメニューです。Mod作者はシンプルなAPIを通じて、動的に設定を登録できます。
+ [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/Community-Mod-Menu]Community Mod Menu (CMM):[/url][/b] 共有のゲーム内Modメニュー。Mod製作者はシンプルなAPIを通じて動的に設定を登録できます。
   [list]
-   [*]トグル、ボタン、数値、スライダー（ダブルクリックでドラッグ可能）、ドロップダウン、テキスト（シングルプレイヤー限定）、リスト設定
-   [*]Modごとのタブ、サブタブ、グループ、および検索機能
+   [*]トグル、ボタン、数値、スライダー（ダブルクリックでドラッグ）、ドロップダウン、テキスト（シングルプレイヤー限定）、リスト設定
+   [*]Modごとのタブ、サブタブ、グループ、および検索
    [*]折りたたみ可能な設定グループ
-   [*]マルチプレイヤーにおいてホストのみが編集可能なグローバル設定
-   [*]デフォルトにリセット（すべてのMod、または選択したModのみ）
+   [*]マルチプレイヤーでのホスト限定編集が可能なグローバル設定
+   [*]デフォルトにリセット（全Mod、または選択したModのみ）
    [*]ドラッグ可能なウィンドウ
-   [*]ゲーム内のエスケープメニュー、またはキーバインド（デフォルトは「m」、変更可能）から開くことができます。
-   [*]国を選択していない状態、ロビー、観戦モードでも開くことができ、前回プレイした国の値を表示します。ただし、国を選択するまで設定の変更はできません。
-   [*][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/CMM-Visual-Editor]CMM Visual Editor[/url]: ブラウザベースのModメニュー作成ツール
+   [*]ゲーム内のエスケープメニュー、またはキーバインド（デフォルトは 'm'、変更可能）から開くことが可能
+   [*]国が選択されていない状態（国選択ロビーやオブザーバーモード）でも開き、最後に選択した国の値を表示します。設定の変更は国を選択するまで行えません。
+   [*][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/CMM-Visual-Editor]CMM Visual Editor[/url]: Modメニューを作成するためのブラウザベースのツール
   [/list]
- [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/Custom-Alerts]カスタムアラート:[/url][/b] ローカライズキーを使用して、アラートバーにカスタムアラートを作成・表示します。左クリック時のアクション設定や、バニラ同様の非表示・ミュート機能も備えています。
- [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/Action-Bar]アクションバー:[/url][/b] ローカライズキーを使用して、カスタムアクションバーボタンを追加します。
- [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/Mod-Banners]Modバナー:[/url][/b] ゲーム開始前のロビー画面に、Modのアイコン、名前、説明を含むバナーを表示します。cmf_register_lobby_bannerで登録可能です。
- [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/On-Action-Hooks#country-transfer]国家の移行:[/url][/b] 国の切り替え（タグ変更、継承など）が発生した際、CMMの設定が自動的に引き継がれます。
- [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/is_host-Trigger]is_hostトリガー:[/url][/b] 現在の国がホストプレイヤーによって操作されているかを確認します。
- [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/is_host-Trigger#cmf_can_use_unrestricted_tools]制限解除ツールの切り替え:[/url][/b] 「制限解除ツールの有効化」設定（cmf_can_use_unrestricted_toolsトリガー、cmm_set_requires_unrestricted_tools_enabledフラグ）によって、特定の機能を制限できます。マルチプレイヤーではホストのみ利用可能です。
- [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/Mod-Detection]Mod検出:[/url][/b] cmf_is_mod_activeトリガーで他のModが有効か、またはcmf_was_mod_active_at_game_startでゲーム開始時に有効であったかを確認できます。
- [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/Warning-Suppression]cmf_suppressエフェクト:[/url][/b] 「使用されているが定義されていない（used but never set）」および「定義されているが使用されていない（set but never used）」というエンジン警告を、単一のエフェクト呼び出しで抑制します。
- [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/GUI-Macros]GUIマクロ:[/url][/b] Nand、Nor、Xorの論理演算マクロ。
- [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/Improved-Vanilla-Top-Level-Widget-Overrides]改善されたバニラのトップレベル・ウィジェットの上書き:[/url][/b] ファイル内のすべてのタイプやテンプレートをコピーすることなく、バニラのトップレベル・ウィジェット（lateralviews、topbar、outliner entriesなど）を上書きできます。CMFには抽出された定義が含まれているため、上書きに必要なのはウィジェット自体のみです。
- [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/On-Action-Hooks]オンアクション・フック:[/url][/b] セーブデータの読み込みフック（on_game_load、on_game_load_after_lobby）や、ゲーム開始時およびロード時の人間プレイヤー国家バリアントを提供します。また、人間プレイヤー向けの共有年間・月間パルスも含まれます。
- [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/Mod-Action-Log]Modアクションログ:[/url][/b] Modのアクションを記録するためのゲーム内共有ログです（マルチプレイヤーではログの消去ができないため、ホストツールの操作記録などに有効です）。
- [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-toolkit]Community Mod Toolkit (CMT):[/url][/b] Modテンプレート、ワークショップアップローダー、Mod翻訳ツールなどの開発支援ツールセットです。
+ [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/Custom-Alerts]カスタムアラート:[/url][/b] ローカライズキーを使用してアラートバーにカスタムアラートを作成・表示します。左クリック時のアクション設定や、バニラ同様の非表示・ミュート機能も備えています。
+ [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/Action-Bar]アクションバー:[/url][/b] ローカライズキーを使用してカスタムアクションバーボタンを追加します。
+ [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/Mod-Banners]Modバナー:[/url][/b] ゲーム開始前のロビー画面にModのバナー（アイコン、名称、説明）を表示します。cmf_register_lobby_banner を使用して登録します。
+ [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/On-Action-Hooks#country-transfer]国の引き継ぎ:[/url][/b] 国の切り替え（タグ変更、継承など）時にCMMの設定が自動的に引き継がれます。
+ [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/is_host-Trigger]is_host トリガー:[/url][/b] 現在の国がホストプレイヤーによって制御されているかどうかを確認します。
+ [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/is_host-Trigger#cmf_can_use_unrestricted_tools]「制限なしツール」の切り替え:[/url][/b] 制限された機能を「Enable Unrestricted Tools（制限なしツールの有効化）」設定の背後に配置します（cmf_can_use_unrestricted_tools トリガー、cmm_set_requires_unrestricted_tools_enabled 設定フラグ）。マルチプレイヤーではホストのみが利用可能です。
+ [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/Mod-Detection]Mod検出:[/url][/b] cmf_is_mod_active トリガーで他のModが有効かどうかを、cmf_was_mod_active_at_game_start でゲーム開始時に有効だったかどうかを確認します。
+ [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/Warning-Suppression]cmf_suppress エフェクト:[/url][/b] 1回のエフェクト呼び出しで、エンジンの「used but never set（使用されているが設定されていない）」および「set but never used（設定されているが使用されていない）」警告を抑制します。
+ [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/GUI-Macros]GUIマクロ:[/url][/b] Nand、Nor、Xor 論理演算マクロ。
+ [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/Improved-Vanilla-Top-Level-Widget-Overrides]改善されたバニラのトップレベルウィジェット上書き:[/url][/b] ファイルからすべてのタイプやテンプレートをコピーすることなく、トップレベルのバニラウィジェット（lateralviews、topbar、outliner entriesなど）を上書きします。CMFには抽出された定義が含まれているため、上書きにはウィジェット本体のみが必要です。
+ [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/On-Action-Hooks]オンアクションフック:[/url][/b] セーブロード用フック（on_game_load、on_game_load_after_lobby）およびゲーム開始・セーブロード時の人間プレイヤー国家用バリアント。また、人間プレイヤー向けの共有の年次・月次パルス（pulses）も含まれています。
+ [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/wiki/Mod-Action-Log]Modアクションログ:[/url][/b] Modのアクション（例：マルチプレイヤーでのホストツールのアクション。マルチではログを消去できないため）を記録するためのゲーム内グローバルログ。
+ [*][b][url=https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-toolkit]Community Mod Toolkit (CMT):[/url][/b] Modテンプレート、ワークショップアップローダー、Mod翻訳機などの開発ツールセット。
 [/list]
 
 [h1]ドキュメント[/h1]
@@ -52,6 +52,7 @@
  [*][url=https://steamcommunity.com/id/Bahmut]Bahmut[/url]
  [*][url=https://steamcommunity.com/id/caesarvincens]CaesarVincens[/url]
  [*][url=https://steamcommunity.com/id/ARealConner]Conner[/url]
+ [*][url=https://steamcommunity.com/id/duhann12]Duhan[/url]
  [*][url=https://steamcommunity.com/id/clickypoo]Glorp[/url]
  [*][url=https://steamcommunity.com/id/pickled-dev]Pickle[/url]
  [*][url=https://steamcommunity.com/id/romaimperator]RomanImperator[/url]
@@ -59,11 +60,11 @@
 
 [h1]CMFを使用しているMod[/h1]
 [list]
- [*][url=https://steamcommunity.com/workshop/filedetails/?id=3691456335]Community Mod Frameworkを使用しているModコレクション[/url]をご覧ください。
+ [*][url=https://steamcommunity.com/workshop/filedetails/?id=3691456335]「Mods using Community Mod Framework」コレクション[/url]をご覧ください
 [/list]
 
 [h1]更新履歴:[/h1]
-[url=https://steamcommunity.com/sharedfiles/filedetails/changelog/3692202776]ワークショップページの変更履歴[/url]をご覧ください。
+ワークショップページの[url=https://steamcommunity.com/sharedfiles/filedetails/changelog/3692202776]「更新履歴」[/url]をご覧ください。
 
 [img]https://raw.githubusercontent.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/main/assets/images/cmf/CMF_Bottom_Banner.png[/img]
 
